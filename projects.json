@@ -8,5 +8,15 @@
     "status": "beta",
     "icon": "media/icon.png",
     "storeUrl": ""
+  },
+  {
+    "slug": "bubududu",
+    "title": "BubuDudu: Love Chase",
+    "tagline": "Run, chase and make up with Bubu and Dudu.",
+    "description": "A cute endless runner for two. Bubu and Dudu run, chase and make up through a cosy town street. Swipe to dodge, jump and roll, collect cookies, and take on the daily duel. No ads, no account, and nothing leaves your phone.",
+    "platform": "Android",
+    "status": "live",
+    "icon": "media/icon.png",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.bubududu.lovechase"
   }
 ]
