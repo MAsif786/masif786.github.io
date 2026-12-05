@@ -1,0 +1,12 @@
+[
+  {
+    "slug": "blip",
+    "title": "Blip: World of Signals",
+    "tagline": "Your phone is a world of signals.",
+    "description": "A small glowing companion lives in your phone and learns the world through its senses: touch, motion, sound, light, colour, steps, nearby signals and even charging. You are its body. Nothing can fail, and everything stays on your phone.",
+    "platform": "Android",
+    "status": "beta",
+    "icon": "media/icon.png",
+    "storeUrl": ""
+  }
+]

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- add-site-project:index (generated template; --force-index replaces it) -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAsif786: Projects</title>
+<meta name="description" content="Games and apps by MAsif786.">
+<style>
+:root{--bg:#0b0f1a;--fg:#e8eefc;--dim:#98a4c0;--acc:#5fd8ff;--card:#131a2b}
+@media(prefers-color-scheme:light){:root{--bg:#f4f6fb;--fg:#16203a;--dim:#53607e;--acc:#0a7fb0;--card:#fff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.2rem 4rem}
+h1{margin:0}p.sub{color:var(--dim);margin:.2rem 0 1.6rem}
+.grid{display:grid;gap:1rem}
+a.card{display:flex;gap:1rem;align-items:center;background:var(--card);border-radius:16px;padding:1rem;text-decoration:none;color:inherit;border:1px solid #ffffff14}
+a.card:hover{border-color:var(--acc)}
+.card img{width:72px;height:72px;border-radius:16px;flex:none;background:#0003}
+.card h2{margin:0;font-size:1.1rem}.card p{margin:.15rem 0 0;color:var(--dim);font-size:.95rem}
+.tag{display:inline-block;font-size:.75rem;color:var(--acc);border:1px solid currentColor;border-radius:99px;padding:0 .5rem;margin-left:.4rem;vertical-align:middle}
+footer{color:var(--dim);font-size:.85rem;margin-top:2rem}a{color:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+<h1>MAsif786</h1>
+<p class="sub">Games and apps. Each project has its own page and privacy policy.</p>
+<div class="grid" id="list"><noscript>Enable JavaScript to see the project list, or open <a href="projects.json">projects.json</a>.</noscript></div>
+<footer>Source: <a href="https://github.com/MAsif786">github.com/MAsif786</a></footer>
+</main>
+<script>
+fetch('projects.json').then(r=>r.json()).then(items=>{
+  const list=document.getElementById('list');
+  items.forEach(p=>{
+    const a=document.createElement('a');a.className='card';a.href=p.slug+'/';
+    const img=document.createElement('img');img.alt='';if(p.icon)img.src=p.slug+'/'+p.icon;
+    const d=document.createElement('div');
+    const h=document.createElement('h2');h.textContent=p.title;
+    if(p.status){const s=document.createElement('span');s.className='tag';s.textContent=p.status;h.appendChild(s);}
+    const t=document.createElement('p');t.textContent=p.tagline||p.description||'';
+    d.append(h,t);a.append(img,d);list.appendChild(a);
+  });
+}).catch(()=>{document.getElementById('list').textContent='Could not load the project list.';});
+</script>
+</body>
+</html>
