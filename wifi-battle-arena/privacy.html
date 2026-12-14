@@ -6,22 +6,25 @@
 <title>Privacy Policy - Bubu vs Dudu: Wi-Fi Battle Arena</title>
 <meta name="description" content="Privacy policy for the game Bubu vs Dudu: Wi-Fi Battle Arena. The game collects no personal data.">
 <style>
-  :root { --bg:#fff7f9; --card:#ffffff; --text:#2b2230; --muted:#6b5f70; --accent:#d9405f; --line:#f1d5dc; --note:#fff0f3; }
+  /* The game's own theme: meadow sky, navy panels, gold trim, the same button colours as in the app. */
+  :root { --sky:#9ed6f5; --meadow:#74bd70; --card:#fffdf6; --text:#1f2440; --muted:#5a6086; --navy:#1e294d; --gold:#ffd94d; --green:#2f8f55; --line:#e9e1c4; --note:#eef8ef; }
   @media (prefers-color-scheme: dark) {
-    :root { --bg:#1d1822; --card:#272031; --text:#f3ecf5; --muted:#b9adbf; --accent:#ff7d96; --line:#3a3046; --note:#33263a; }
+    :root { --sky:#141c38; --meadow:#1d3a2c; --card:#1e294d; --text:#f4f2ea; --muted:#b8bfe0; --navy:#10182f; --green:#7fd49c; --line:#38446f; --note:#243a46; }
   }
   * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  main { max-width:720px; margin:0 auto; padding:32px 16px 56px; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:28px 24px; }
-  h1 { font-size:1.7rem; line-height:1.25; margin:0 0 4px; color:var(--accent); }
-  h2 { font-size:1.15rem; margin:28px 0 6px; }
+  html { background:var(--meadow); }
+  body { margin:0; min-height:100vh; background:linear-gradient(180deg, var(--sky) 0, var(--sky) 260px, var(--meadow) 620px); color:var(--text); font:17px/1.65 ui-rounded,"SF Pro Rounded",Nunito,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:28px 16px 48px; }
+  .card { background:var(--card); border:4px solid var(--gold); border-radius:24px; overflow:hidden; padding:0 24px 28px; box-shadow:0 12px 30px rgba(16,24,47,.25); }
+  h1 { margin:0 -24px 16px; padding:104px 24px 18px; background:var(--navy) url(media/icon.png) center 18px / 76px 76px no-repeat; color:var(--gold); text-align:center; font-size:1.8rem; line-height:1.25; border-bottom:4px solid var(--gold); }
+  h2 { font-size:1.15rem; margin:30px 0 8px; padding:6px 14px; border-radius:12px; background:var(--navy); color:var(--gold); }
   p, li { margin:8px 0; }
   ul { padding-left:22px; }
-  .date { color:var(--muted); font-size:.92rem; margin:0 0 18px; }
-  .summary { background:var(--note); border-left:4px solid var(--accent); padding:12px 16px; border-radius:8px; }
-  a { color:var(--accent); }
-  footer { color:var(--muted); font-size:.85rem; text-align:center; margin-top:20px; }
+  li::marker { color:var(--green); }
+  .date { color:var(--muted); font-size:.92rem; margin:0 0 18px; text-align:center; }
+  .summary { background:var(--note); border:2px solid var(--green); padding:12px 16px; border-radius:16px; }
+  a { color:var(--green); font-weight:600; overflow-wrap:anywhere; }
+  footer { color:var(--text); font-size:.85rem; text-align:center; margin-top:20px; }
 </style>
 </head>
 <body>
