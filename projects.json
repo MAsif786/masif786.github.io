@@ -26,7 +26,7 @@
     "description": "Short, cartoon-style matches against the computer, a Practice mode to learn the moves, and same-network Wi-Fi play with a friend. No ads, no purchases and no account.",
     "platform": "Android",
     "status": "beta",
-    "icon": "",
+    "icon": "media/icon.png",
     "storeUrl": ""
   }
 ]
