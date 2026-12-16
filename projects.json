@@ -28,5 +28,15 @@
     "status": "beta",
     "icon": "media/icon.png",
     "storeUrl": ""
+  },
+  {
+    "slug": "machinedost",
+    "title": "MachineDost",
+    "tagline": "Your phone listens to your machines.",
+    "description": "MachineDost turns your phone into a machine-health monitor. Place it on a pump, motor, generator or fridge; it learns what healthy sounds and feels like and warns you when something changes. Works offline, English and Urdu, and everything stays on your phone.",
+    "platform": "Android",
+    "status": "beta",
+    "icon": "media/icon.png",
+    "storeUrl": ""
   }
 ]
