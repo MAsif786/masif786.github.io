@@ -7,7 +7,7 @@
     "grace_seconds": 120
   },
   "house": {
-    "enabled": false,
+    "enabled": true,
     "card": {
       "enabled": true,
       "show_on": "any",
