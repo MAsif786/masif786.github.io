@@ -8,13 +8,6 @@
   },
   "house": {
     "enabled": true,
-    "card": {
-      "enabled": true,
-      "show_on": "any",
-      "every_matches": 1,
-      "first_after_matches": 1,
-      "min_seconds_between": 0
-    },
     "button": {
       "enabled": true
     },
@@ -26,6 +19,13 @@
         "icon": "https://masif786.github.io/blip/media/icon.png",
         "weight": 1
       }
-    ]
+    ],
+    "ad": {
+      "enabled": true,
+      "show_on": "any",
+      "every_matches": 1,
+      "first_after_matches": 1,
+      "min_seconds_between": 0
+    }
   }
 }
