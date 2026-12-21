@@ -13,10 +13,10 @@
     },
     "apps": [
       {
-        "package": "com.blip.game",
-        "title": "Blip: World of Signals",
-        "tagline": "A glowing pet that feels your phone",
-        "icon": "https://masif786.github.io/blip/media/icon.png",
+        "package": "com.bubududu.lovechase",
+        "title": "BubuDudu Love Chase",
+        "tagline": "A cute couple runner: dodge, make up, run again",
+        "icon": "https://masif786.github.io/bubududu/media/icon.png",
         "weight": 1
       }
     ],
