@@ -1,0 +1,31 @@
+{
+  "ads": {
+    "enabled": false,
+    "first_after_runs": 3,
+    "runs_between": 3,
+    "min_seconds_between": 600,
+    "grace_seconds": 120
+  },
+  "house": {
+    "enabled": true,
+    "button": {
+      "enabled": false
+    },
+    "apps": [
+      {
+        "package": "game.bubuvsdudu",
+        "title": "Bubu vs Dudu",
+        "tagline": "The chibi bear couple fights it out",
+        "icon": "https://masif786.github.io/wifi-battle-arena/media/icon.png",
+        "weight": 1
+      }
+    ],
+    "ad": {
+      "enabled": true,
+      "show_on": "any",
+      "every_runs": 3,
+      "first_after_runs": 3,
+      "min_seconds_between": 300
+    }
+  }
+}
