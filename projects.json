@@ -38,5 +38,15 @@
     "status": "live",
     "icon": "media/icon.png",
     "storeUrl": "https://play.google.com/store/apps/details?id=game.bubuvsdudu"
+  },
+  {
+    "slug": "rollcade",
+    "title": "Rollcade: Motion Games",
+    "tagline": "Your phone is the controller.",
+    "description": "Tilt, bounce, flick, swing and point your phone in six short party games against the computer.",
+    "platform": "Android",
+    "status": "soon",
+    "icon": "media/icon.png",
+    "storeUrl": ""
   }
 ]
