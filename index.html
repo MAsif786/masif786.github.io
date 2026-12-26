@@ -86,8 +86,8 @@ const ORDER={live:0,beta:1,soon:2};
 const LABEL={live:'Live',beta:'Beta',soon:'Coming soon'};
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
 const me=document.getElementById('me');
-const loadProjects=fetch('projects.json').then(r=>r.json());
-fetch('profile.json').then(r=>r.json()).then(async f=>{
+const loadProjects=fetch('projects.json',{cache:'no-cache'}).then(r=>r.json());
+fetch('profile.json',{cache:'no-cache'}).then(r=>r.json()).then(async f=>{
   const items=await loadProjects.catch(()=>[]);
   me.textContent='';
   const t=el('div','txt');
@@ -107,7 +107,7 @@ fetch('profile.json').then(r=>r.json()).then(async f=>{
   const dd=document.getElementById('do');
   (f.do||[]).forEach(x=>{const c=el('div','c'),b=el('div');b.append(el('h3',null,x.title),el('p',null,x.text));c.append(el('div','ic',x.icon||'\u2728'),b);dd.append(c);});
 }).catch(()=>{me.hidden=true;});
-const loadProfile=fetch('profile.json').then(r=>r.json()).catch(()=>({}));
+const loadProfile=fetch('profile.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({}));
 Promise.all([loadProjects,loadProfile]).then(([items,prof])=>{
   items.sort((a,b)=>(ORDER[a.status]??9)-(ORDER[b.status]??9));
   const list=document.getElementById('list'),chips=document.getElementById('chips'),cards=[];
