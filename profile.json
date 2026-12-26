@@ -5,7 +5,7 @@
   "location": "Lahore, Pakistan",
   "since": 2016,
   "avatar": "media/avatar.png",
-  "bio": "Years of Python and industrial IoT backends across different industries. Now I turn my wildest ideas into Android games, apps and tools, and ship the ones that click.",
+  "bio": "Years of Python and industrial IoT backends across different industries. Now I chase ideas in every direction (games, machine monitoring, home security, whatever's next) and ship the ones that click.",
   "skills": [
     "Python",
     "Django",
@@ -34,7 +34,7 @@
     }
   ],
   "greeting": "Hi, I'm Asif, but call me Ace.",
-  "headline": "Engineer by trade. Game maker by choice.",
+  "headline": "Engineer by trade. Idea chaser by choice.",
   "do": [
     {
       "icon": "🧱",
@@ -58,8 +58,8 @@
     },
     {
       "icon": "📱",
-      "title": "Android apps & games",
-      "text": "Kotlin apps and Godot games, plus an open-source Godot plugin for anonymous Wi-Fi scanning."
+      "title": "Apps, games & tools",
+      "text": "Kotlin and Godot ideas on Android, from games to machine monitoring and home security."
     },
     {
       "icon": "💬",
