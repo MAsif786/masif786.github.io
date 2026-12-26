@@ -98,6 +98,7 @@ fetch('profile.json').then(r=>r.json()).then(async f=>{
   const st=el('div','stats'),add=(n,l)=>{const s=el('div','stat');s.append(el('b',null,String(n)),el('span',null,l));st.append(s);};
   add(items.length,'Projects');
   const live=items.filter(i=>i.status==='live').length;if(live)add(live,'Live on Play');
+  if(f.repos&&f.repos.length)add(f.repos.length,'Open source');
   if(f.since)add(new Date().getFullYear()-f.since,'Years building');
   t.append(st);
   if(f.links&&f.links.length){const l=el('div','links');f.links.forEach(k=>{const a=el('a',null,k.label);a.href=k.url;l.append(a);});t.append(l);}
@@ -141,7 +142,8 @@ Promise.all([loadProjects,loadProfile]).then(([items,prof])=>{
           const isProj=!c.classList.contains('repo');
           c.classList.toggle('feat',show&&first&&isProj);if(show&&isProj)first=false;});};
       chips.append(b);};
-    mk('all','All');kinds.forEach(k=>mk(k,labelOf(k)));
+    const n=k=>cards.filter(c=>k==='all'||c.dataset.kind===k).length;
+    mk('all','All \u00b7 '+n('all'));kinds.forEach(k=>mk(k,labelOf(k)+' \u00b7 '+n(k)));
   }
 }).catch(()=>{document.getElementById('list').textContent='Could not load the project list.';});
 </script>
