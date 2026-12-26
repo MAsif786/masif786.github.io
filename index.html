@@ -4,12 +4,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0f1a">
 <title>MAsif786: Projects</title>
 <meta name="description" content="Muhammad Asif (Ace), software engineer in Lahore, Pakistan. Engineer by trade. Idea chaser by choice. Games, apps and tools.">
 <style>
 :root{--bg:#0b0f1a;--fg:#e8eefc;--dim:#98a4c0;--acc:#fdb913}
 @media(prefers-color-scheme:light){:root{--bg:#f4f6fb;--fg:#16203a;--dim:#53607e;--acc:#a86f00}}
 *{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .me{--acc:#fdb913;--gold:#fdb913;position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:1.5rem;align-items:center;
   margin-bottom:1.2rem;padding:1.5rem 2rem 0;border-radius:26px;overflow:hidden;
   background:radial-gradient(44rem 22rem at 0 0,#2f4b8a55,transparent),linear-gradient(135deg,#142447,#0b1020);
@@ -66,8 +68,22 @@ h2.sec{font-size:1.3rem;margin:0 0 .2rem}
 .layout .do .ic{width:2.2rem;height:2.2rem;font-size:1.1rem;border-radius:11px}
 .layout .do h3{font-size:.98rem}.layout .do p{font-size:.8rem;line-height:1.35}
 }
-@media(max-width:46rem){.me{--px:1.2rem;grid-template-columns:1fr;padding:1.4rem 1.2rem 0}
-.pic{order:-1;margin:0 auto}.pic img{height:min(32vh,13rem)}.me .txt{padding-bottom:0}}
+@media(max-width:46rem){
+.me{--px:1.2rem;display:grid;grid-template-columns:minmax(0,1fr) 7rem;column-gap:.8rem;gap:0 .8rem;align-items:start;padding:1.2rem 1.2rem 0}
+.me .txt{display:contents}
+.me .hi{grid-column:1;grid-row:1;font-size:.9rem;align-self:end}
+.me h1{grid-column:1;grid-row:2;font-size:1.4rem;margin:.25rem 0 .2rem}
+.me .pic{grid-column:2;grid-row:1/3;order:0;margin:0;align-self:end;justify-self:end;width:7rem}
+.me .pic img{height:auto;width:100%;max-width:none}
+.me .bio,.me .loc,.me .stats,.me .foot{grid-column:1/-1}
+.me .bio{font-size:.95rem;line-height:1.55;margin:.8rem 0 .7rem}
+.me .loc{font-size:.88rem;margin:0 0 .2rem}
+.me .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;margin:.7rem 0 1rem;padding:.8rem 0 0;border-top:1px solid #fdb91330}
+.me .stat b{font-size:1.35rem}.me .stat span{font-size:.64rem;line-height:1.25;display:block;margin-top:.15rem}
+.me .foot{margin:0 -1.2rem;padding:.8rem 1.2rem;background:#0a1226;border-top:1px solid #fdb91333}
+.me .foot .links{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;margin:0}
+.me .foot .links a{min-height:44px;display:flex;align-items:center;justify-content:center;padding:0;font-size:.8rem;text-align:center}
+}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
 main{max-width:78rem;margin:0 auto;padding:1.2rem 1.2rem .5rem}
 h1{margin:0;font-size:2rem}p.sub{color:var(--dim);margin:.2rem 0 1.4rem}
@@ -127,6 +143,9 @@ a.row b{font:600 .92rem ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;col
 a.row .d{color:var(--dim);font-size:.86rem;line-height:1.4}
 @media(max-width:40rem){#list,.oss{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(max-width:46rem){.snav a{padding:.6rem .4rem;min-height:44px;display:inline-flex;align-items:center;font-size:.8rem}.snav{gap:0;justify-content:space-between}#feat .feat .banner{min-height:0;aspect-ratio:2.05/1}}
+@media(max-width:46rem){footer a{display:inline-block;padding:.75rem .15rem}}
+@media(max-width:22.5rem){.snav a{padding:.6rem .25rem;font-size:.76rem}}
 .kl{font-size:.8rem;color:var(--dim);text-transform:capitalize}
 a.card .go{position:absolute;top:.7rem;right:.8rem;width:1.9rem;height:1.9rem;display:grid;place-items:center;border-radius:50%;
   background:color-mix(in srgb,var(--bg) 70%,transparent);color:var(--acc);font-weight:700;opacity:.0;transition:opacity .15s}
