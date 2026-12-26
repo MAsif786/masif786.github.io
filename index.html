@@ -37,6 +37,13 @@
 .do .ic{flex:none;width:2.8rem;height:2.8rem;display:grid;place-items:center;font-size:1.4rem;border-radius:14px;
   background:color-mix(in srgb,var(--acc) 18%,transparent)}
 .do h3{margin:.1rem 0 .15rem;font-size:1rem}.do p{margin:0;color:var(--dim);font-size:.9rem;line-height:1.45}
+.os{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));margin:0 0 1rem}
+.os a{display:flex;flex-direction:column;gap:.35rem;padding:.9rem 1rem;border-radius:16px;text-decoration:none;color:var(--fg);
+  background:color-mix(in srgb,var(--fg) 4%,var(--bg));border:1px solid color-mix(in srgb,var(--fg) 12%,transparent);transition:transform .15s,border-color .15s}
+.os a:hover,.os a:focus-visible{transform:translateY(-2px);border-color:var(--acc);outline:none}
+.os b{font:600 .95rem ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--acc);word-break:break-all}
+.os span.d{color:var(--dim);font-size:.9rem;line-height:1.45;flex:1}
+.os .tag{align-self:flex-start}
 h2.sec{font-size:1.3rem;margin:0 0 .2rem}
 @media(max-width:46rem){.me{grid-template-columns:1fr;padding:1.4rem 1.2rem 0}.pic{order:-1;margin:0 auto}.pic img{height:min(32vh,13rem)}.me .txt{padding-bottom:1.8rem}}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
@@ -76,6 +83,9 @@ footer{color:var(--dim);font-size:.85rem;margin-top:2.5rem}a{color:var(--acc)}
 <p class="sub">Each project has its own page, look and privacy policy.</p>
 <div class="chips" id="chips" role="group" aria-label="Filter projects"></div>
 <div class="grid" id="list"><noscript>Enable JavaScript to see the project list, or open <a href="projects.json">projects.json</a>.</noscript></div>
+<section id="osec" hidden><h2 class="sec" style="margin-top:2.2rem">Open source</h2>
+<p class="sub">Public repositories on GitHub, free to read and use.</p>
+<div class="os" id="os"></div></section>
 <footer>Source: <a href="https://github.com/MAsif786">github.com/MAsif786</a></footer>
 </main>
 <script>
@@ -100,6 +110,9 @@ fetch('profile.json').then(r=>r.json()).then(async f=>{
   if(f.links&&f.links.length){const l=el('div','links');f.links.forEach(k=>{const a=el('a',null,k.label);a.href=k.url;l.append(a);});t.append(l);}
   me.append(t);
   if(f.avatar){const w=el('div','pic'),i=el('img');i.alt=f.name+' portrait';i.src=f.avatar;w.append(i);me.append(w);}
+  if(f.repos&&f.repos.length){const o=document.getElementById('os');
+    f.repos.forEach(r=>{const a=el('a');a.href=r.url;a.rel='noopener';a.append(el('b',null,r.name),el('span','d',r.desc),el('span','tag',r.lang));o.append(a);});
+    document.getElementById('osec').hidden=false;}
   const dd=document.getElementById('do');
   (f.do||[]).forEach(x=>{const c=el('div','c'),b=el('div');b.append(el('h3',null,x.title),el('p',null,x.text));c.append(el('div','ic',x.icon||'\u2728'),b);dd.append(c);});
 }).catch(()=>{me.hidden=true;});

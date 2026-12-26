@@ -37,26 +37,101 @@
   "headline": "Experienced engineer, now making games & apps.",
   "do": [
     {
-      "title": "Backend & IoT",
-      "text": "APIs, data pipelines and services in Python, from industrial devices to the cloud.",
-      "icon": "🛠️"
+      "icon": "🧱",
+      "title": "Backend & data",
+      "text": "Python, Django and FastAPI services, multi-tenant systems and data pipelines."
     },
     {
+      "icon": "🏭",
+      "title": "Industrial IoT",
+      "text": "Device-to-cloud pipelines and Node-RED integrations for industrial equipment."
+    },
+    {
+      "icon": "🤖",
+      "title": "AI agent tooling",
+      "text": "An MCP server that lets AI agents draw editable vector art, plus explainable-AI experiments."
+    },
+    {
+      "icon": "🧰",
+      "title": "Developer tools",
+      "text": "A Rust compiler that turns intent into a Python backend, and a plugin-based devops CLI."
+    },
+    {
+      "icon": "📱",
       "title": "Android apps & games",
-      "text": "Kotlin apps and Godot games, built and shipped under the APEX ZENKAI name.",
-      "icon": "📱"
+      "text": "Kotlin apps and Godot games, plus an open-source Godot plugin for anonymous Wi-Fi scanning."
     },
     {
-      "title": "AI-assisted building",
-      "text": "Trying wide ideas quickly with AI coding tools, keeping the ones that work.",
-      "icon": "⚡"
+      "icon": "💬",
+      "title": "Chat & automation",
+      "text": "A plugin-driven chat companion that helps and plays games without needing an LLM."
     }
   ],
   "principles": [
-    "AI-assisted coding",
-    "Android first",
-    "Plain-language privacy policies"
+    "Python",
+    "Rust",
+    "Kotlin",
+    "Godot",
+    "AI agents",
+    "IIoT",
+    "React"
   ],
   "nickname": "Ace",
-  "studio": "APEX ZENKAI"
+  "studio": "APEX ZENKAI",
+  "repos": [
+    {
+      "name": "avge-engine",
+      "lang": "Python",
+      "desc": "Vector illustration tools for AI agents, served as an MCP server. Outputs clean, editable SVG.",
+      "url": "https://github.com/MAsif786/avge-engine"
+    },
+    {
+      "name": "intentc",
+      "lang": "Rust",
+      "desc": "Compiles a short intent definition into a layered Python backend: models, routes, rules, auth and tests.",
+      "url": "https://github.com/MAsif786/intentc"
+    },
+    {
+      "name": "godot-wifi-scan",
+      "lang": "Kotlin",
+      "desc": "Godot 4 Android plugin that lists nearby Wi-Fi networks as anonymous records. Names never reach the game.",
+      "url": "https://github.com/MAsif786/godot-wifi-scan"
+    },
+    {
+      "name": "rory",
+      "lang": "Python",
+      "desc": "A modular, rule-based chat companion with pluggable tools and games. No LLM needed.",
+      "url": "https://github.com/MAsif786/rory"
+    },
+    {
+      "name": "cli-forge",
+      "lang": "JavaScript",
+      "desc": "Interactive terminal toolbox for everyday devops tasks, with drop-in plugins.",
+      "url": "https://github.com/MAsif786/cli-forge"
+    },
+    {
+      "name": "MAES",
+      "lang": "Python",
+      "desc": "Evaluates analogies for structural similarity and moral validity with explainable AI.",
+      "url": "https://github.com/MAsif786/MAES"
+    },
+    {
+      "name": "multi-tenant-django",
+      "lang": "Python",
+      "desc": "Django boilerplate for multi-tenancy: an isolated database per tenant on a shared app server.",
+      "url": "https://github.com/MAsif786/multi-tenant-django"
+    },
+    {
+      "name": "node-red-contribute-iiot-devices",
+      "lang": "Node-RED",
+      "desc": "A Node-RED node that reads industrial devices from ready-made config files.",
+      "url": "https://github.com/MAsif786/node-red-contribute-iiot-devices"
+    },
+    {
+      "name": "alpha.css",
+      "lang": "CSS",
+      "desc": "A small CSS library that makes animated alphabets.",
+      "url": "https://github.com/MAsif786/alpha.css"
+    }
+  ]
 }
