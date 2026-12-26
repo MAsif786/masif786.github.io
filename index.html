@@ -37,13 +37,6 @@
 .do .ic{flex:none;width:2.8rem;height:2.8rem;display:grid;place-items:center;font-size:1.4rem;border-radius:14px;
   background:color-mix(in srgb,var(--acc) 18%,transparent)}
 .do h3{margin:.1rem 0 .15rem;font-size:1rem}.do p{margin:0;color:var(--dim);font-size:.9rem;line-height:1.45}
-.os{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));margin:0 0 1rem}
-.os a{display:flex;flex-direction:column;gap:.35rem;padding:.9rem 1rem;border-radius:16px;text-decoration:none;color:var(--fg);
-  background:color-mix(in srgb,var(--fg) 4%,var(--bg));border:1px solid color-mix(in srgb,var(--fg) 12%,transparent);transition:transform .15s,border-color .15s}
-.os a:hover,.os a:focus-visible{transform:translateY(-2px);border-color:var(--acc);outline:none}
-.os b{font:600 .95rem ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--acc);word-break:break-all}
-.os span.d{color:var(--dim);font-size:.9rem;line-height:1.45;flex:1}
-.os .tag{align-self:flex-start}
 h2.sec{font-size:1.3rem;margin:0 0 .2rem}
 @media(max-width:46rem){.me{grid-template-columns:1fr;padding:1.4rem 1.2rem 0}.pic{order:-1;margin:0 auto}.pic img{height:min(32vh,13rem)}.me .txt{padding-bottom:1.8rem}}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
@@ -56,6 +49,9 @@ h1{margin:0;font-size:2rem}p.sub{color:var(--dim);margin:.2rem 0 1.4rem}
 a.card{position:relative;display:flex;flex-direction:column;overflow:hidden;border-radius:20px;text-decoration:none;
   color:var(--fg);background:var(--bg);border:1px solid color-mix(in srgb,var(--acc) 35%,transparent);transition:transform .15s,box-shadow .15s}
 a.card:hover,a.card:focus-visible{transform:translateY(-3px);box-shadow:0 12px 32px color-mix(in srgb,var(--acc) 35%,transparent);outline:none}
+a.card.repo{background:color-mix(in srgb,var(--fg) 4%,var(--bg));border-color:color-mix(in srgb,var(--fg) 14%,transparent);padding:1rem 1.1rem;gap:.4rem}
+.repo b{font:600 .98rem ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--acc);word-break:break-all}
+.repo .d{color:var(--dim);font-size:.92rem;line-height:1.45;flex:1}
 a.card[hidden]{display:none}
 a.card.feat{grid-column:1/-1;flex-direction:row}
 .banner{aspect-ratio:2/1;background:color-mix(in srgb,var(--acc) 25%,var(--bg)) center/cover no-repeat}
@@ -80,12 +76,9 @@ footer{color:var(--dim);font-size:.85rem;margin-top:2.5rem}a{color:var(--acc)}
 <section class="me" id="me" aria-label="About"><noscript><h1>MAsif786</h1></noscript></section>
 <section class="do" id="do" aria-label="What I do"></section>
 <h2 class="sec">Projects</h2>
-<p class="sub">Each project has its own page, look and privacy policy.</p>
+<p class="sub">Apps and games each have their own page and privacy policy. Open-source repos link to GitHub.</p>
 <div class="chips" id="chips" role="group" aria-label="Filter projects"></div>
 <div class="grid" id="list"><noscript>Enable JavaScript to see the project list, or open <a href="projects.json">projects.json</a>.</noscript></div>
-<section id="osec" hidden><h2 class="sec" style="margin-top:2.2rem">Open source</h2>
-<p class="sub">Public repositories on GitHub, free to read and use.</p>
-<div class="os" id="os"></div></section>
 <footer>Source: <a href="https://github.com/MAsif786">github.com/MAsif786</a></footer>
 </main>
 <script>
@@ -110,13 +103,11 @@ fetch('profile.json').then(r=>r.json()).then(async f=>{
   if(f.links&&f.links.length){const l=el('div','links');f.links.forEach(k=>{const a=el('a',null,k.label);a.href=k.url;l.append(a);});t.append(l);}
   me.append(t);
   if(f.avatar){const w=el('div','pic'),i=el('img');i.alt=f.name+' portrait';i.src=f.avatar;w.append(i);me.append(w);}
-  if(f.repos&&f.repos.length){const o=document.getElementById('os');
-    f.repos.forEach(r=>{const a=el('a');a.href=r.url;a.rel='noopener';a.append(el('b',null,r.name),el('span','d',r.desc),el('span','tag',r.lang));o.append(a);});
-    document.getElementById('osec').hidden=false;}
   const dd=document.getElementById('do');
   (f.do||[]).forEach(x=>{const c=el('div','c'),b=el('div');b.append(el('h3',null,x.title),el('p',null,x.text));c.append(el('div','ic',x.icon||'\u2728'),b);dd.append(c);});
 }).catch(()=>{me.hidden=true;});
-loadProjects.then(items=>{
+const loadProfile=fetch('profile.json').then(r=>r.json()).catch(()=>({}));
+Promise.all([loadProjects,loadProfile]).then(([items,prof])=>{
   items.sort((a,b)=>(ORDER[a.status]??9)-(ORDER[b.status]??9));
   const list=document.getElementById('list'),chips=document.getElementById('chips'),cards=[];
   items.forEach((p,i)=>{
@@ -135,14 +126,22 @@ loadProjects.then(items=>{
     body.append(head,el('p',null,p.tagline||p.description||''),meta,el('span','cta','Open project \u2192'));
     a.append(ban,body);list.append(a);cards.push(a);
   });
-  const kinds=[...new Set(items.map(p=>p.kind||'other'))];
+  (prof.repos||[]).forEach((r,n)=>{
+    const a=el('a','card repo');if(n===0&&cards.length)a.style.gridColumnStart='1';a.href=r.url;a.rel='noopener';a.dataset.kind='open source';
+    const meta=el('div','meta');if(r.role)meta.append(el('span','tag live',r.role));meta.append(el('span','tag',r.lang));
+    a.append(el('b',null,r.name),el('span','d',r.desc),meta,el('span','cta','View on GitHub \u2192'));
+    list.append(a);cards.push(a);
+  });
+  const kinds=[...new Set(cards.map(c=>c.dataset.kind))];
+  const labelOf=k=>k==='open source'?'Open source':k.charAt(0).toUpperCase()+k.slice(1)+'s';
   if(kinds.length>1){
     const mk=(k,label)=>{const b=el('button',null,label);b.setAttribute('aria-pressed',k==='all');
       b.onclick=()=>{chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
         let first=true;cards.forEach(c=>{const show=k==='all'||c.dataset.kind===k;c.hidden=!show;
-          c.classList.toggle('feat',show&&first);if(show)first=false;});};
+          const isProj=!c.classList.contains('repo');
+          c.classList.toggle('feat',show&&first&&isProj);if(show&&isProj)first=false;});};
       chips.append(b);};
-    mk('all','All');kinds.forEach(k=>mk(k,k.charAt(0).toUpperCase()+k.slice(1)+'s'));
+    mk('all','All');kinds.forEach(k=>mk(k,labelOf(k)));
   }
 }).catch(()=>{document.getElementById('list').textContent='Could not load the project list.';});
 </script>

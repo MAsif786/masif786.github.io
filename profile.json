@@ -95,7 +95,15 @@
       "name": "godot-wifi-scan",
       "lang": "Kotlin",
       "desc": "Godot 4 Android plugin that lists nearby Wi-Fi networks as anonymous records. Names never reach the game.",
-      "url": "https://github.com/MAsif786/godot-wifi-scan"
+      "url": "https://github.com/MAsif786/godot-wifi-scan",
+      "role": "Author"
+    },
+    {
+      "name": "godot-battery",
+      "lang": "GDScript",
+      "role": "Contributor",
+      "desc": "Battery level and charging state plugin for Godot 4 on Android and iOS. I added Godot 4.8 support and a recorded device test (2 merged PRs).",
+      "url": "https://github.com/godot-mobile-plugins/godot-battery"
     },
     {
       "name": "rory",
