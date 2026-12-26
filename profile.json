@@ -5,7 +5,7 @@
   "location": "Lahore, Pakistan",
   "since": 2016,
   "avatar": "media/avatar.png",
-  "bio": "I've built software for different industries, mostly Python backends and industrial IoT. Now I'm trying my wide-ranging ideas as Android games, apps and tools, using AI-assisted coding to ship them fast.",
+  "bio": "Python and industrial IoT backends for different industries. Now I try my wide-ranging ideas as Android games, apps and tools, using AI-assisted coding to ship fast.",
   "skills": [
     "Python",
     "Django",
@@ -34,19 +34,22 @@
     }
   ],
   "greeting": "Hi, I'm Asif, but call me Ace.",
-  "headline": "Experienced software engineer, now turning my own ideas into games and apps.",
+  "headline": "Experienced engineer, now making games & apps.",
   "do": [
     {
       "title": "Backend & IoT",
-      "text": "APIs, data pipelines and services in Python, from industrial devices to the cloud."
+      "text": "APIs, data pipelines and services in Python, from industrial devices to the cloud.",
+      "icon": "🛠️"
     },
     {
       "title": "Android apps & games",
-      "text": "Kotlin apps and Godot games, built and shipped under the APEX ZENKAI name."
+      "text": "Kotlin apps and Godot games, built and shipped under the APEX ZENKAI name.",
+      "icon": "📱"
     },
     {
       "title": "AI-assisted building",
-      "text": "Trying wide ideas quickly with AI coding tools, keeping the ones that work."
+      "text": "Trying wide ideas quickly with AI coding tools, keeping the ones that work.",
+      "icon": "⚡"
     }
   ],
   "principles": [
