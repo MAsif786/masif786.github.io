@@ -1,0 +1,46 @@
+# Muhammad Asif (Ace)
+
+> Engineer by trade. Idea chaser by choice. Years of software engineering, building applications across different industries. Now I'm chasing my wild ideas and building: games, machine monitoring, home security, and shipping the ones that click.
+
+Lahore, Pakistan · Software engineer · APEX ZENKAI studio
+
+## Projects
+
+- [BubuDudu: Love Chase](https://masif786.github.io/bubududu/): Run, chase and make up with Bubu and Dudu. Status: live. Android. Google Play: https://play.google.com/store/apps/details?id=com.bubududu.lovechase. Privacy policy: https://masif786.github.io/bubududu/privacy.html.
+- [Wi-Fi Battle Arena](https://masif786.github.io/wifi-battle-arena/): A family-friendly 2D fighting game starring a cute couple. Status: live. Android. Google Play: https://play.google.com/store/apps/details?id=game.bubuvsdudu. Privacy policy: https://masif786.github.io/wifi-battle-arena/privacy.html.
+- [Blip: World of Signals](https://masif786.github.io/blip/): Your phone is a world of signals. Status: beta. Android. Privacy policy: https://masif786.github.io/blip/privacy.html.
+- [MachineDost](https://masif786.github.io/machinedost/): Your phone listens to your machines. Status: beta. Android. Privacy policy: https://masif786.github.io/machinedost/privacy.html.
+- [Rollcade: Motion Games](https://masif786.github.io/rollcade/): Your phone is the controller. Status: soon. Android. Privacy policy: https://masif786.github.io/rollcade/privacy.html.
+
+## Open source
+
+- [avge-engine](https://github.com/MAsif786/avge-engine): Vector illustration tools for AI agents, served as an MCP server. Outputs clean, editable SVG. Python
+- [intentc](https://github.com/MAsif786/intentc): Compiles a short intent definition into a layered Python backend: models, routes, rules, auth and tests. Rust
+- [godot-wifi-scan](https://github.com/MAsif786/godot-wifi-scan): Godot 4 Android plugin that lists nearby Wi-Fi networks as anonymous records. Names never reach the game. Kotlin (Author)
+- [godot-battery](https://github.com/godot-mobile-plugins/godot-battery): Battery level and charging state plugin for Godot 4 on Android and iOS. I added Godot 4.8 support and a recorded device test (2 merged PRs). GDScript (Contributor)
+- [rory](https://github.com/MAsif786/rory): A modular, rule-based chat companion with pluggable tools and games. No LLM needed. Python
+- [cli-forge](https://github.com/MAsif786/cli-forge): Interactive terminal toolbox for everyday devops tasks, with drop-in plugins. JavaScript
+- [MAES](https://github.com/MAsif786/MAES): Evaluates analogies for structural similarity and moral validity with explainable AI. Python
+- [multi-tenant-django](https://github.com/MAsif786/multi-tenant-django): Django boilerplate for multi-tenancy: an isolated database per tenant on a shared app server. Python
+- [node-red-contribute-iiot-devices](https://github.com/MAsif786/node-red-contribute-iiot-devices): A Node-RED node that reads industrial devices from ready-made config files. Node-RED
+- [alpha.css](https://github.com/MAsif786/alpha.css): A small CSS library that makes animated alphabets. CSS
+
+## What I do
+
+- Backend & data: Python, Django and FastAPI services, multi-tenant systems and data pipelines.
+- Industrial IoT: Device-to-cloud pipelines and Node-RED integrations for industrial equipment.
+- AI agent tooling: An MCP server that lets AI agents draw editable vector art, plus explainable-AI experiments.
+- Developer tools: A Rust compiler that turns intent into a Python backend, and a plugin-based devops CLI.
+- Apps, games & tools: Kotlin and Godot ideas on Android, from games to machine monitoring and home security.
+- Chat & automation: A plugin-driven chat companion that helps and plays games without needing an LLM.
+
+## Links
+
+- [GitHub](https://github.com/MAsif786)
+- [LinkedIn](https://www.linkedin.com/in/masif3110)
+- [YouTube](https://www.youtube.com/@MuhammadAsif001)
+
+## Notes
+
+- Site: https://masif786.github.io/ (data in profile.json and projects.json).
+- Each app and game has its own page and privacy policy under its folder.

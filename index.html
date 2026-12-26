@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MAsif786: Projects</title>
-<meta name="description" content="Games, apps and tools by MAsif786.">
+<meta name="description" content="Muhammad Asif (Ace), software engineer in Lahore, Pakistan. Engineer by trade. Idea chaser by choice. Games, apps and tools.">
 <style>
 :root{--bg:#0b0f1a;--fg:#e8eefc;--dim:#98a4c0;--acc:#fdb913}
 @media(prefers-color-scheme:light){:root{--bg:#f4f6fb;--fg:#16203a;--dim:#53607e;--acc:#a86f00}}
@@ -14,7 +14,8 @@
   margin-bottom:1.2rem;padding:1.5rem 2rem 0;border-radius:26px;overflow:hidden;
   background:radial-gradient(44rem 22rem at 0 0,#2f4b8a55,transparent),linear-gradient(135deg,#142447,#0b1020);
   border:1px solid #fdb91340;color:#f1f4ff}
-.me .txt{padding-bottom:1.5rem;min-width:0}
+.me .txt{padding-bottom:0;min-width:0}
+.me .links{margin-bottom:1.2rem}
 .hi{color:var(--gold);font-weight:700;letter-spacing:.02em;margin:0}
 .me h1{font-size:clamp(1.5rem,3.2vw,2.25rem);line-height:1.12;margin:.2rem 0 .6rem}
 .me .bio{color:#b8c3e6;margin:0 0 .7rem;max-width:34rem;font-size:.95rem;line-height:1.5}
@@ -38,9 +39,37 @@
   background:color-mix(in srgb,var(--acc) 18%,transparent)}
 .do h3{margin:.1rem 0 .15rem;font-size:1rem}.do p{margin:0;color:var(--dim);font-size:.9rem;line-height:1.45}
 h2.sec{font-size:1.3rem;margin:0 0 .2rem}
-@media(max-width:46rem){.me{grid-template-columns:1fr;padding:1.4rem 1.2rem 0}.pic{order:-1;margin:0 auto}.pic img{height:min(32vh,13rem)}.me .txt{padding-bottom:1.8rem}}
+@media(min-width:62rem){
+.layout{display:grid;grid-template-columns:23rem minmax(0,1fr);gap:2rem;align-items:start}
+.layout footer{padding-bottom:2rem;margin-top:0}
+.layout aside{position:sticky;top:1rem;height:calc(100vh - 2rem);min-height:30rem;max-height:46rem}
+.layout aside .me{--px:1.7rem;height:100%;margin:0;padding:1.7rem var(--px) 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:max-content max-content max-content max-content minmax(0,1fr) max-content;gap:0 .6rem;align-items:start;overflow:hidden}
+.layout aside .me .txt{display:contents}
+.layout aside .hi,.layout aside .me h1,.layout aside .me .bio,.layout aside .loc{grid-column:1/-1}
+.layout aside .hi{font-size:.92rem}
+.layout aside .me h1{font-size:1.7rem;margin:.3rem 0 .8rem}
+.layout aside .me .bio{font-size:1rem;line-height:1.6;color:#d3dbf5;margin:0 0 1rem}
+.layout aside .loc{font-size:.9rem;margin:0 0 .5rem}
+.layout aside .stats{grid-row:5;grid-column:1;align-self:center;display:flex;flex-direction:column;gap:.55rem;margin:0;padding:0;border:0}
+.layout aside .stat{display:flex;align-items:baseline;gap:.5rem}
+.layout aside .stat b{display:inline;font-size:1.45rem;min-width:2.2rem}
+.layout aside .stat span{font-size:.72rem}
+.layout aside .pic{grid-row:5;grid-column:2;align-self:stretch;position:relative;min-height:0;margin:0;display:block;pointer-events:none;overflow:visible}
+.layout aside .pic img{display:block;position:absolute;right:-1.9rem;bottom:0;height:100%;width:auto;max-width:none;max-height:13.6rem;aspect-ratio:1;object-fit:cover;object-position:top}
+.layout aside .foot{grid-row:6;grid-column:1/-1;margin:0 calc(var(--px)*-1);padding:.9rem var(--px) 1rem;background:#0a1226;border-top:1px solid #fdb91333}
+.layout aside .foot .pr{margin:0 0 .7rem;gap:.35rem}
+.layout aside .foot .links{flex-wrap:nowrap;gap:.4rem;margin:0}
+.layout aside .foot .links a{padding:.28rem .75rem;font-size:.84rem;min-width:0}
+.layout .do{grid-template-columns:repeat(3,1fr);gap:.8rem;margin-bottom:1.8rem}
+.layout .do{gap:.7rem;margin-bottom:1.4rem}
+.layout .do .c{padding:.75rem .85rem;gap:.7rem}
+.layout .do .ic{width:2.2rem;height:2.2rem;font-size:1.1rem;border-radius:11px}
+.layout .do h3{font-size:.98rem}.layout .do p{font-size:.8rem;line-height:1.35}
+}
+@media(max-width:46rem){.me{--px:1.2rem;grid-template-columns:1fr;padding:1.4rem 1.2rem 0}
+.pic{order:-1;margin:0 auto}.pic img{height:min(32vh,13rem)}.me .txt{padding-bottom:0}}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
-main{max-width:60rem;margin:0 auto;padding:1.2rem 1.2rem 4rem}
+main{max-width:78rem;margin:0 auto;padding:1.2rem 1.2rem .5rem}
 h1{margin:0;font-size:2rem}p.sub{color:var(--dim);margin:.2rem 0 1.4rem}
 .chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
 .chips button{font:inherit;font-size:.85rem;color:var(--fg);background:none;border:1px solid #8884;border-radius:99px;padding:.2rem .9rem;cursor:pointer}
@@ -66,20 +95,308 @@ a.card.feat{grid-column:1/-1;flex-direction:row}
 .tag{font-size:.72rem;color:var(--acc);border:1px solid currentColor;border-radius:99px;padding:0 .55rem;text-transform:uppercase;letter-spacing:.04em}
 .tag.live{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:700}
 .cta{margin-top:.6rem;color:var(--acc);font-weight:700;font-size:.95rem}
-footer{color:var(--dim);font-size:.85rem;margin-top:2.5rem}a{color:var(--acc)}
+footer{color:var(--dim);font-size:.85rem;margin-top:2.5rem;padding-bottom:3.5rem}a{color:var(--acc)}
 @media(max-width:40rem){a.card.feat{flex-direction:column}.feat .banner{aspect-ratio:2/1;min-height:0}}
 @media(prefers-reduced-motion:reduce){a.card{transition:none}a.card:hover{transform:none}}
+.snav{position:sticky;top:0;z-index:5;display:flex;gap:.4rem;flex-wrap:nowrap;overflow-x:auto;padding:.7rem 0;margin:0 0 1.2rem;
+  background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);scrollbar-width:none}
+.snav::-webkit-scrollbar{display:none}
+.snav a{flex:none;color:var(--dim);text-decoration:none;font-size:.88rem;padding:.3rem .9rem;border-radius:99px;border:1px solid transparent}
+.snav a:hover{color:var(--fg)}
+.snav a[aria-current=true]{color:#1a1405;background:var(--acc);font-weight:700}
+.blk{margin:0 0 2.6rem;scroll-margin-top:4rem}
+h2.sec{display:flex;align-items:baseline;gap:.7rem;font-size:1.35rem;margin:0 0 .3rem}
+h2.sec i{font:700 .75rem ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--acc);letter-spacing:.1em;font-style:normal}
+h2.sec small{font-size:.85rem;font-weight:400;color:var(--dim)}
+h2.sec::after{content:"";flex:1;border-top:1px solid color-mix(in srgb,var(--fg) 14%,transparent);transform:translateY(-.3rem);order:3}
+h2.sec small{order:2}
+.blk .sub{margin:0 0 1rem;font-size:.92rem}
+#feat{margin-top:1rem}
+#feat a.card.feat{box-shadow:0 14px 40px color-mix(in srgb,var(--acc) 22%,transparent)}
+#feat .feat .banner{min-height:14rem;background-size:contain;background-color:var(--bg)}
+#feat .feat h2{font-size:1.7rem}
+#feat .feat .cta{display:inline-block;align-self:flex-start;background:var(--acc);color:var(--bg);padding:.4rem 1.1rem;border-radius:99px}
+#list{grid-template-columns:repeat(2,1fr)}
+#list a.card:last-child:nth-child(odd){grid-column:1/-1}
+.oss{display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+a.row{display:flex;flex-direction:column;gap:.25rem;padding:.7rem .9rem;border-radius:14px;text-decoration:none;color:var(--fg);
+  border:1px solid color-mix(in srgb,var(--fg) 14%,transparent);background:color-mix(in srgb,var(--fg) 4%,var(--bg));transition:border-color .15s,transform .15s}
+a.row:hover,a.row:focus-visible{border-color:var(--acc);transform:translateY(-2px);outline:none}
+a.row .top{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+a.row b{font:600 .92rem ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--acc);word-break:break-all;margin-right:auto}
+a.row .d{color:var(--dim);font-size:.86rem;line-height:1.4}
+@media(max-width:40rem){#list,.oss{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.kl{font-size:.8rem;color:var(--dim);text-transform:capitalize}
+a.card .go{position:absolute;top:.7rem;right:.8rem;width:1.9rem;height:1.9rem;display:grid;place-items:center;border-radius:50%;
+  background:color-mix(in srgb,var(--bg) 70%,transparent);color:var(--acc);font-weight:700;opacity:.0;transition:opacity .15s}
+a.card:hover .go,a.card:focus-visible .go{opacity:1}
+@media(hover:none){a.card .go{opacity:1}}
+.me{--px:2rem}
+/*seo*/#static{max-width:46rem;margin:2rem auto;padding:0 1.2rem;line-height:1.55}#static h1{font-size:2rem;margin:.2rem 0}#static h2{margin:1.6rem 0 .4rem}#static li{margin:.35rem 0}#static a{color:var(--acc)}.js #static{display:none}html:not(.js) .layout{display:none}
 </style>
+<script>document.documentElement.className='js'</script>
+<!--seo:jsonld:start-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://masif786.github.io/#me",
+      "name": "Muhammad Asif",
+      "alternateName": "Ace",
+      "url": "https://masif786.github.io/",
+      "image": "https://masif786.github.io/media/avatar.png",
+      "jobTitle": "Software engineer",
+      "description": "Years of software engineering, building applications across different industries. Now I'm chasing my wild ideas and building: games, machine monitoring, home security, and shipping the ones that click.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lahore",
+        "addressCountry": "PK"
+      },
+      "knowsAbout": [
+        "Python",
+        "Django",
+        "IIoT",
+        "Kotlin",
+        "Godot / GDScript",
+        "JavaScript",
+        "Rust"
+      ],
+      "sameAs": [
+        "https://github.com/MAsif786",
+        "https://www.linkedin.com/in/masif3110",
+        "https://www.youtube.com/@MuhammadAsif001"
+      ],
+      "brand": {
+        "@type": "Brand",
+        "name": "APEX ZENKAI"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://masif786.github.io/#site",
+      "url": "https://masif786.github.io/",
+      "name": "Muhammad Asif (Ace)",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://masif786.github.io/#me"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "BubuDudu: Love Chase",
+      "url": "https://masif786.github.io/bubududu/",
+      "description": "Run, chase and make up with Bubu and Dudu.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Android",
+      "author": {
+        "@id": "https://masif786.github.io/#me"
+      },
+      "image": "https://masif786.github.io/bubududu/media/icon.png",
+      "sameAs": "https://play.google.com/store/apps/details?id=com.bubududu.lovechase"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Wi-Fi Battle Arena",
+      "url": "https://masif786.github.io/wifi-battle-arena/",
+      "description": "A family-friendly 2D fighting game starring a cute couple.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Android",
+      "author": {
+        "@id": "https://masif786.github.io/#me"
+      },
+      "image": "https://masif786.github.io/wifi-battle-arena/media/icon.png",
+      "sameAs": "https://play.google.com/store/apps/details?id=game.bubuvsdudu"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Blip: World of Signals",
+      "url": "https://masif786.github.io/blip/",
+      "description": "Your phone is a world of signals.",
+      "applicationCategory": "MobileApplication",
+      "operatingSystem": "Android",
+      "author": {
+        "@id": "https://masif786.github.io/#me"
+      },
+      "image": "https://masif786.github.io/blip/media/icon.png"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "MachineDost",
+      "url": "https://masif786.github.io/machinedost/",
+      "description": "Your phone listens to your machines.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Android",
+      "author": {
+        "@id": "https://masif786.github.io/#me"
+      },
+      "image": "https://masif786.github.io/machinedost/media/icon.png"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Rollcade: Motion Games",
+      "url": "https://masif786.github.io/rollcade/",
+      "description": "Your phone is the controller.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Android",
+      "author": {
+        "@id": "https://masif786.github.io/#me"
+      },
+      "image": "https://masif786.github.io/rollcade/media/icon.png"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "avge-engine",
+      "codeRepository": "https://github.com/MAsif786/avge-engine",
+      "programmingLanguage": "Python",
+      "description": "Vector illustration tools for AI agents, served as an MCP server. Outputs clean, editable SVG.",
+      "author": {
+        "@id": "https://masif786.github.io/#me"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "intentc",
+      "codeRepository": "https://github.com/MAsif786/intentc",
+      "programmingLanguage": "Rust",
+      "description": "Compiles a short intent definition into a layered Python backend: models, routes, rules, auth and tests.",
+      "author": {
+        "@id": "https://masif786.github.io/#me"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "godot-wifi-scan",
+      "codeRepository": "https://github.com/MAsif786/godot-wifi-scan",
+      "programmingLanguage": "Kotlin",
+      "description": "Godot 4 Android plugin that lists nearby Wi-Fi networks as anonymous records. Names never reach the game.",
+      "author": {
+        "@id": "https://masif786.github.io/#me"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "godot-battery",
+      "codeRepository": "https://github.com/godot-mobile-plugins/godot-battery",
+      "programmingLanguage": "GDScript",
+      "description": "Battery level and charging state plugin for Godot 4 on Android and iOS. I added Godot 4.8 support and a recorded device test (2 merged PRs).",
+      "contributor": {
+        "@id": "https://masif786.github.io/#me"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "rory",
+      "codeRepository": "https://github.com/MAsif786/rory",
+      "programmingLanguage": "Python",
+      "description": "A modular, rule-based chat companion with pluggable tools and games. No LLM needed.",
+      "author": {
+        "@id": "https://masif786.github.io/#me"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "cli-forge",
+      "codeRepository": "https://github.com/MAsif786/cli-forge",
+      "programmingLanguage": "JavaScript",
+      "description": "Interactive terminal toolbox for everyday devops tasks, with drop-in plugins.",
+      "author": {
+        "@id": "https://masif786.github.io/#me"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "MAES",
+      "codeRepository": "https://github.com/MAsif786/MAES",
+      "programmingLanguage": "Python",
+      "description": "Evaluates analogies for structural similarity and moral validity with explainable AI.",
+      "author": {
+        "@id": "https://masif786.github.io/#me"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "multi-tenant-django",
+      "codeRepository": "https://github.com/MAsif786/multi-tenant-django",
+      "programmingLanguage": "Python",
+      "description": "Django boilerplate for multi-tenancy: an isolated database per tenant on a shared app server.",
+      "author": {
+        "@id": "https://masif786.github.io/#me"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "node-red-contribute-iiot-devices",
+      "codeRepository": "https://github.com/MAsif786/node-red-contribute-iiot-devices",
+      "programmingLanguage": "Node-RED",
+      "description": "A Node-RED node that reads industrial devices from ready-made config files.",
+      "author": {
+        "@id": "https://masif786.github.io/#me"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "alpha.css",
+      "codeRepository": "https://github.com/MAsif786/alpha.css",
+      "programmingLanguage": "CSS",
+      "description": "A small CSS library that makes animated alphabets.",
+      "author": {
+        "@id": "https://masif786.github.io/#me"
+      }
+    }
+  ]
+}
+</script>
+<!--seo:jsonld:end-->
 </head>
 <body>
 <main>
-<section class="me" id="me" aria-label="About"><noscript><h1>MAsif786</h1></noscript></section>
-<section class="do" id="do" aria-label="What I do"></section>
-<h2 class="sec">Projects</h2>
-<p class="sub">Apps and games each have their own page and privacy policy. Open-source repos link to GitHub.</p>
-<div class="chips" id="chips" role="group" aria-label="Filter projects"></div>
-<div class="grid" id="list"><noscript>Enable JavaScript to see the project list, or open <a href="projects.json">projects.json</a>.</noscript></div>
+<div class="layout">
+<aside><section class="me" id="me" aria-label="About"></section></aside>
+<div class="left">
+<nav class="snav" id="snav" aria-label="Sections"><a href="#featured">Featured</a><a href="#projects">Projects</a><a href="#oss">Open source</a><a href="#what">What I do</a></nav>
+<section class="blk" id="featured"><h2 class="sec"><i>01</i>Featured</h2><div id="feat"></div></section>
+<section class="blk" id="projects"><h2 class="sec"><i>02</i>More projects<small id="pc"></small></h2><p class="sub">Each app and game has its own page and privacy policy.</p><div class="grid" id="list"></div></section>
+<section class="blk" id="oss"><h2 class="sec"><i>03</i>Open source<small id="oc"></small></h2><p class="sub">Things I built or contributed to, on GitHub.</p><div class="oss" id="osslist"></div></section>
+<section class="blk" id="what"><h2 class="sec"><i>04</i>What I do</h2><div class="do" id="do"></div></section>
 <footer>Source: <a href="https://github.com/MAsif786">github.com/MAsif786</a></footer>
+</div>
+</div>
+<!--seo:static:start-->
+<div id="static">
+<h1>Muhammad Asif (Ace)</h1>
+<p><strong>Engineer by trade. Idea chaser by choice.</strong></p>
+<p>Years of software engineering, building applications across different industries. Now I&#x27;m chasing my wild ideas and building: games, machine monitoring, home security, and shipping the ones that click.</p>
+<p>Lahore, Pakistan · Software engineer · APEX ZENKAI studio</p>
+<ul><li><a href="https://github.com/MAsif786">GitHub</a></li><li><a href="https://www.linkedin.com/in/masif3110">LinkedIn</a></li><li><a href="https://www.youtube.com/@MuhammadAsif001">YouTube</a></li></ul>
+<h2>Projects</h2><ul>
+<li><a href="https://masif786.github.io/bubududu/">BubuDudu: Love Chase</a>: Run, chase and make up with Bubu and Dudu. (live, Android) <a href="https://play.google.com/store/apps/details?id=com.bubududu.lovechase">Google Play</a> <a href="https://masif786.github.io/bubududu/privacy.html">Privacy policy</a></li>
+<li><a href="https://masif786.github.io/wifi-battle-arena/">Wi-Fi Battle Arena</a>: A family-friendly 2D fighting game starring a cute couple. (live, Android) <a href="https://play.google.com/store/apps/details?id=game.bubuvsdudu">Google Play</a> <a href="https://masif786.github.io/wifi-battle-arena/privacy.html">Privacy policy</a></li>
+<li><a href="https://masif786.github.io/blip/">Blip: World of Signals</a>: Your phone is a world of signals. (beta, Android) <a href="https://masif786.github.io/blip/privacy.html">Privacy policy</a></li>
+<li><a href="https://masif786.github.io/machinedost/">MachineDost</a>: Your phone listens to your machines. (beta, Android) <a href="https://masif786.github.io/machinedost/privacy.html">Privacy policy</a></li>
+<li><a href="https://masif786.github.io/rollcade/">Rollcade: Motion Games</a>: Your phone is the controller. (soon, Android) <a href="https://masif786.github.io/rollcade/privacy.html">Privacy policy</a></li>
+</ul><h2>Open source</h2><ul>
+<li><a href="https://github.com/MAsif786/avge-engine">avge-engine</a> (Python): Vector illustration tools for AI agents, served as an MCP server. Outputs clean, editable SVG.</li>
+<li><a href="https://github.com/MAsif786/intentc">intentc</a> (Rust): Compiles a short intent definition into a layered Python backend: models, routes, rules, auth and tests.</li>
+<li><a href="https://github.com/MAsif786/godot-wifi-scan">godot-wifi-scan</a> (Kotlin) [Author]: Godot 4 Android plugin that lists nearby Wi-Fi networks as anonymous records. Names never reach the game.</li>
+<li><a href="https://github.com/godot-mobile-plugins/godot-battery">godot-battery</a> (GDScript) [Contributor]: Battery level and charging state plugin for Godot 4 on Android and iOS. I added Godot 4.8 support and a recorded device test (2 merged PRs).</li>
+<li><a href="https://github.com/MAsif786/rory">rory</a> (Python): A modular, rule-based chat companion with pluggable tools and games. No LLM needed.</li>
+<li><a href="https://github.com/MAsif786/cli-forge">cli-forge</a> (JavaScript): Interactive terminal toolbox for everyday devops tasks, with drop-in plugins.</li>
+<li><a href="https://github.com/MAsif786/MAES">MAES</a> (Python): Evaluates analogies for structural similarity and moral validity with explainable AI.</li>
+<li><a href="https://github.com/MAsif786/multi-tenant-django">multi-tenant-django</a> (Python): Django boilerplate for multi-tenancy: an isolated database per tenant on a shared app server.</li>
+<li><a href="https://github.com/MAsif786/node-red-contribute-iiot-devices">node-red-contribute-iiot-devices</a> (Node-RED): A Node-RED node that reads industrial devices from ready-made config files.</li>
+<li><a href="https://github.com/MAsif786/alpha.css">alpha.css</a> (CSS): A small CSS library that makes animated alphabets.</li>
+</ul><h2>What I do</h2><ul>
+<li><strong>Backend &amp; data</strong>: Python, Django and FastAPI services, multi-tenant systems and data pipelines.</li>
+<li><strong>Industrial IoT</strong>: Device-to-cloud pipelines and Node-RED integrations for industrial equipment.</li>
+<li><strong>AI agent tooling</strong>: An MCP server that lets AI agents draw editable vector art, plus explainable-AI experiments.</li>
+<li><strong>Developer tools</strong>: A Rust compiler that turns intent into a Python backend, and a plugin-based devops CLI.</li>
+<li><strong>Apps, games &amp; tools</strong>: Kotlin and Godot ideas on Android, from games to machine monitoring and home security.</li>
+<li><strong>Chat &amp; automation</strong>: A plugin-driven chat companion that helps and plays games without needing an LLM.</li>
+</ul></div>
+<!--seo:static:end-->
 </main>
 <script>
 const ORDER={live:0,beta:1,soon:2};
@@ -94,14 +411,15 @@ fetch('profile.json',{cache:'no-cache'}).then(r=>r.json()).then(async f=>{
   t.append(el('p','hi',f.greeting||f.name),el('h1',null,f.headline||f.role));
   if(f.bio)t.append(el('p','bio',f.bio));
   if(f.location)t.append(el('span','loc','\ud83d\udccd '+[f.location,f.role,f.studio?f.studio+' studio':''].filter(Boolean).join(' \u00b7 ')));
-  if(f.principles&&f.principles.length){const p=el('div','pr');f.principles.forEach(k=>p.append(el('span','tag',k)));t.append(p);}
   const st=el('div','stats'),add=(n,l)=>{const s=el('div','stat');s.append(el('b',null,String(n)),el('span',null,l));st.append(s);};
   add(items.length,'Projects');
   const live=items.filter(i=>i.status==='live').length;if(live)add(live,'Live on Play');
   if(f.repos&&f.repos.length)add(f.repos.length,'Open source');
   if(f.since)add(new Date().getFullYear()-f.since,'Years building');
   t.append(st);
-  if(f.links&&f.links.length){const l=el('div','links');f.links.forEach(k=>{const a=el('a',null,k.label);a.href=k.url;l.append(a);});t.append(l);}
+  const foot=el('div','foot');
+  if(f.links&&f.links.length){const l=el('div','links');f.links.forEach(k=>{const a=el('a',null,k.label);a.href=k.url;l.append(a);});foot.append(l);}
+  t.append(foot);
   me.append(t);
   if(f.avatar){const w=el('div','pic'),i=el('img');i.alt=f.name+' portrait';i.src=f.avatar;w.append(i);me.append(w);}
   const dd=document.getElementById('do');
@@ -110,42 +428,45 @@ fetch('profile.json',{cache:'no-cache'}).then(r=>r.json()).then(async f=>{
 const loadProfile=fetch('profile.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({}));
 Promise.all([loadProjects,loadProfile]).then(([items,prof])=>{
   items.sort((a,b)=>(ORDER[a.status]??9)-(ORDER[b.status]??9));
-  const list=document.getElementById('list'),chips=document.getElementById('chips'),cards=[];
-  items.forEach((p,i)=>{
-    const t=p.theme||{},a=el('a','card'+(i===0?' feat':''));a.href=p.slug+'/';a.dataset.kind=p.kind||'other';
+  const mkCard=(p,feat)=>{
+    const t=p.theme||{},a=el('a','card'+(feat?' feat':''));a.href=p.slug+'/';
     ['bg','fg','dim','acc'].forEach(k=>{if(t[k])a.style.setProperty('--'+k,t[k]);});
-    const img=p.hero||p.icon;
-    const ban=el('div','banner');if(img)ban.style.backgroundImage='url("'+p.slug+'/'+img+'")';
+    const img=p.hero||p.icon,ban=el('div','banner');
+    if(img)ban.style.backgroundImage='url("'+p.slug+'/'+img+'")';
     ban.setAttribute('role','presentation');
     const body=el('div','body'),head=el('div','head');
     if(p.icon){const ic=el('img');ic.alt='';ic.src=p.slug+'/'+p.icon;head.append(ic);}
     head.append(el('h2',null,p.title));
     const meta=el('div','meta');
     if(p.status)meta.append(el('span','tag '+p.status,LABEL[p.status]||p.status));
-    if(p.kind)meta.append(el('span','tag',p.kind));
-    if(p.platform)meta.append(el('span','tag',p.platform));
-    body.append(head,el('p',null,p.tagline||p.description||''),meta,el('span','cta','Open project \u2192'));
-    a.append(ban,body);list.append(a);cards.push(a);
+    const kl=[p.kind,p.platform].filter(Boolean).join(' \u00b7 ');if(kl)meta.append(el('span','kl',kl));
+    body.append(head,el('p',null,p.tagline||p.description||''),meta);
+    if(feat)body.append(el('span','cta','Open project \u2192'));else a.append(el('span','go','\u2197'));
+    a.append(ban,body);return a;
+  };
+  const feat=document.getElementById('feat'),list=document.getElementById('list');
+  if(items.length){feat.textContent='';feat.append(mkCard(items[0],true));}
+  else document.getElementById('featured').hidden=true;
+  items.slice(1).forEach(p=>list.append(mkCard(p,false)));
+  if(items.length<2)document.getElementById('projects').hidden=true;
+  else document.getElementById('pc').textContent=items.length-1;
+  const repos=prof.repos||[],ol=document.getElementById('osslist');
+  repos.forEach(r=>{
+    const a=el('a','row');a.href=r.url;a.rel='noopener';
+    const top=el('div','top');top.append(el('b',null,r.name));
+    if(r.role)top.append(el('span','tag live',r.role));
+    top.append(el('span','kl',r.lang));
+    a.append(top,el('span','d',r.desc));ol.append(a);
   });
-  (prof.repos||[]).forEach((r,n)=>{
-    const a=el('a','card repo');if(n===0&&cards.length)a.style.gridColumnStart='1';a.href=r.url;a.rel='noopener';a.dataset.kind='open source';
-    const meta=el('div','meta');if(r.role)meta.append(el('span','tag live',r.role));meta.append(el('span','tag',r.lang));
-    a.append(el('b',null,r.name),el('span','d',r.desc),meta,el('span','cta','View on GitHub \u2192'));
-    list.append(a);cards.push(a);
-  });
-  const kinds=[...new Set(cards.map(c=>c.dataset.kind))];
-  const labelOf=k=>k==='open source'?'Open source':k.charAt(0).toUpperCase()+k.slice(1)+'s';
-  if(kinds.length>1){
-    const mk=(k,label)=>{const b=el('button',null,label);b.setAttribute('aria-pressed',k==='all');
-      b.onclick=()=>{chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
-        let first=true;cards.forEach(c=>{const show=k==='all'||c.dataset.kind===k;c.hidden=!show;
-          const isProj=!c.classList.contains('repo');
-          c.classList.toggle('feat',show&&first&&isProj);if(show&&isProj)first=false;});};
-      chips.append(b);};
-    const n=k=>cards.filter(c=>k==='all'||c.dataset.kind===k).length;
-    mk('all','All \u00b7 '+n('all'));kinds.forEach(k=>mk(k,labelOf(k)+' \u00b7 '+n(k)));
+  if(!repos.length)document.getElementById('oss').hidden=true;
+  else document.getElementById('oc').textContent=repos.length;
+  const links=[...document.querySelectorAll('#snav a')],map=new Map();
+  links.forEach(l=>{const s=document.querySelector(l.getAttribute('href'));if(s&&!s.hidden)map.set(s,l);else l.hidden=true;});
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.removeAttribute('aria-current'));map.get(e.target).setAttribute('aria-current','true');}}),{rootMargin:'-20% 0px -65% 0px'});
+    map.forEach((l,s)=>io.observe(s));
   }
-}).catch(()=>{document.getElementById('list').textContent='Could not load the project list.';});
+}).catch(()=>{document.getElementById('feat').textContent='Could not load the project list.';});
 </script>
 </body>
 </html>
