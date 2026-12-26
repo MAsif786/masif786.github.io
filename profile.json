@@ -5,7 +5,7 @@
   "location": "Lahore, Pakistan",
   "since": 2016,
   "avatar": "media/avatar.png",
-  "bio": "Python and industrial IoT backends for different industries. Now I try my wide-ranging ideas as Android games, apps and tools, using AI-assisted coding to ship fast.",
+  "bio": "Years of Python and industrial IoT backends across different industries. Now I turn my wildest ideas into Android games, apps and tools, and ship the ones that click.",
   "skills": [
     "Python",
     "Django",
@@ -34,7 +34,7 @@
     }
   ],
   "greeting": "Hi, I'm Asif, but call me Ace.",
-  "headline": "Experienced engineer, now making games & apps.",
+  "headline": "Engineer by trade. Game maker by choice.",
   "do": [
     {
       "icon": "🧱",
