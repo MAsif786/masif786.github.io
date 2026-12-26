@@ -85,7 +85,7 @@ fetch('profile.json').then(r=>r.json()).then(async f=>{
   const t=el('div','txt');
   t.append(el('p','hi',f.greeting||f.name),el('h1',null,f.headline||f.role));
   if(f.bio)t.append(el('p','bio',f.bio));
-  if(f.location)t.append(el('span','loc','\ud83d\udccd '+f.location+' \u00b7 '+f.role));
+  if(f.location)t.append(el('span','loc','\ud83d\udccd '+[f.location,f.role,f.studio?f.studio+' studio':''].filter(Boolean).join(' \u00b7 ')));
   if(f.principles&&f.principles.length){const p=el('div','pr');f.principles.forEach(k=>p.append(el('span','tag',k)));t.append(p);}
   const st=el('div','stats'),add=(n,l)=>{const s=el('div','stat');s.append(el('b',null,String(n)),el('span',null,l));st.append(s);};
   add(items.length,'Projects');

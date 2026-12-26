@@ -1,19 +1,19 @@
 {
   "name": "Muhammad Asif",
   "handle": "MAsif786",
-  "role": "Backend developer",
-  "location": "Okara, Pakistan",
+  "role": "Software engineer",
+  "location": "Lahore, Pakistan",
   "since": 2016,
   "avatar": "media/avatar.png",
-  "bio": "My projects run on your phone, ask for as little as they can, and come with a privacy policy written in plain language.",
+  "bio": "I've built software for different industries, mostly Python backends and industrial IoT. Now I'm trying my wide-ranging ideas as Android games, apps and tools, using AI-assisted coding to ship them fast.",
   "skills": [
     "Python",
+    "Django",
+    "IIoT",
     "Kotlin",
     "Godot / GDScript",
     "JavaScript",
-    "TypeScript",
-    "Rust",
-    "PHP"
+    "Rust"
   ],
   "links": [
     {
@@ -21,8 +21,12 @@
       "url": "https://github.com/MAsif786"
     },
     {
-      "label": "About me",
-      "url": "https://about.me/i.am.muhammadasif"
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/masif3110"
+    },
+    {
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@MuhammadAsif001"
     },
     {
       "label": "Email",
@@ -30,26 +34,26 @@
     }
   ],
   "greeting": "Hi, I'm Asif, but call me Ace.",
-  "headline": "I build backends for a living, and small Android games, apps and tools for fun.",
+  "headline": "Experienced software engineer, now turning my own ideas into games and apps.",
   "do": [
     {
-      "title": "Backend",
-      "text": "APIs, data and services in Python, plus the occasional Rust and PHP."
+      "title": "Backend & IoT",
+      "text": "APIs, data pipelines and services in Python, from industrial devices to the cloud."
     },
     {
       "title": "Android apps & games",
-      "text": "Kotlin apps and Godot games, designed to work offline."
+      "text": "Kotlin apps and Godot games, built and shipped under the APEX ZENKAI name."
     },
     {
-      "title": "Tools & experiments",
-      "text": "Small utilities that do one job well, from machine monitoring to motion games."
+      "title": "AI-assisted building",
+      "text": "Trying wide ideas quickly with AI coding tools, keeping the ones that work."
     }
   ],
   "principles": [
-    "Private by default",
-    "Works offline",
-    "No account needed",
-    "Plain-language privacy policy"
+    "AI-assisted coding",
+    "Android first",
+    "Plain-language privacy policies"
   ],
-  "nickname": "Ace"
+  "nickname": "Ace",
+  "studio": "APEX ZENKAI"
 }
