@@ -361,7 +361,7 @@ a.card:hover .go,a.card:focus-visible .go{opacity:1}
 <section class="blk" id="projects"><h2 class="sec"><i>02</i>More projects<small id="pc"></small></h2><p class="sub">Each app and game has its own page and privacy policy.</p><div class="grid" id="list"></div></section>
 <section class="blk" id="oss"><h2 class="sec"><i>03</i>Open source<small id="oc"></small></h2><p class="sub">Things I built or contributed to, on GitHub.</p><div class="oss" id="osslist"></div></section>
 <section class="blk" id="what"><h2 class="sec"><i>04</i>What I do</h2><div class="do" id="do"></div></section>
-<footer>Source: <a href="https://github.com/MAsif786">github.com/MAsif786</a></footer>
+<footer>Source: <a href="https://github.com/MAsif786">github.com/MAsif786</a> · Visits are counted with Cloudflare Web Analytics (no cookies).</footer>
 </div>
 </div>
 <!--seo:static:start-->
@@ -468,5 +468,8 @@ Promise.all([loadProjects,loadProfile]).then(([items,prof])=>{
   }
 }).catch(()=>{document.getElementById('feat').textContent='Could not load the project list.';});
 </script>
+<!--cfwa:start-->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e952f6763b384f209d9a95983a7d27b7"}'></script>
+<!--cfwa:end-->
 </body>
 </html>
