@@ -7,7 +7,17 @@
     "platform": "Android",
     "status": "beta",
     "icon": "media/icon.png",
-    "storeUrl": ""
+    "storeUrl": "",
+    "kind": "app",
+    "hero": "media/hero.png",
+    "theme": {
+      "bg": "#0b1020",
+      "fg": "#e8eefc",
+      "dim": "#9aa8c8",
+      "acc": "#5fd8ff",
+      "card": "#131a2b",
+      "font": "system"
+    }
   },
   {
     "slug": "bubududu",
@@ -17,7 +27,17 @@
     "platform": "Android",
     "status": "live",
     "icon": "media/icon.png",
-    "storeUrl": "https://play.google.com/store/apps/details?id=com.bubududu.lovechase"
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.bubududu.lovechase",
+    "kind": "game",
+    "hero": "media/hero.png",
+    "theme": {
+      "bg": "#fdf3dc",
+      "fg": "#4a3a33",
+      "dim": "#8a7468",
+      "acc": "#d94f70",
+      "card": "#ffffff",
+      "font": "rounded"
+    }
   },
   {
     "slug": "machinedost",
@@ -27,7 +47,17 @@
     "platform": "Android",
     "status": "beta",
     "icon": "media/icon.png",
-    "storeUrl": ""
+    "storeUrl": "",
+    "kind": "tool",
+    "hero": "media/hero.png",
+    "theme": {
+      "bg": "#071f1e",
+      "fg": "#e3f4f1",
+      "dim": "#8fb5b0",
+      "acc": "#4fe0c8",
+      "card": "#0d2d2b",
+      "font": "system"
+    }
   },
   {
     "slug": "wifi-battle-arena",
@@ -37,7 +67,17 @@
     "platform": "Android",
     "status": "live",
     "icon": "media/icon.png",
-    "storeUrl": "https://play.google.com/store/apps/details?id=game.bubuvsdudu"
+    "storeUrl": "https://play.google.com/store/apps/details?id=game.bubuvsdudu",
+    "kind": "game",
+    "hero": "media/hero.png",
+    "theme": {
+      "bg": "#14244a",
+      "fg": "#f1f4ff",
+      "dim": "#a3b2dc",
+      "acc": "#ffd24a",
+      "card": "#1c3163",
+      "font": "rounded"
+    }
   },
   {
     "slug": "rollcade",
@@ -47,6 +87,16 @@
     "platform": "Android",
     "status": "soon",
     "icon": "media/icon.png",
-    "storeUrl": ""
+    "storeUrl": "",
+    "kind": "game",
+    "hero": "media/hero.png",
+    "theme": {
+      "bg": "#1b1740",
+      "fg": "#fff4ea",
+      "dim": "#bcb3e0",
+      "acc": "#ff8a2a",
+      "card": "#272058",
+      "font": "rounded"
+    }
   }
 ]

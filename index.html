@@ -5,41 +5,127 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MAsif786: Projects</title>
-<meta name="description" content="Games and apps by MAsif786.">
+<meta name="description" content="Games, apps and tools by MAsif786.">
 <style>
-:root{--bg:#0b0f1a;--fg:#e8eefc;--dim:#98a4c0;--acc:#5fd8ff;--card:#131a2b}
-@media(prefers-color-scheme:light){:root{--bg:#f4f6fb;--fg:#16203a;--dim:#53607e;--acc:#0a7fb0;--card:#fff}}
+:root{--bg:#0b0f1a;--fg:#e8eefc;--dim:#98a4c0;--acc:#fdb913}
+@media(prefers-color-scheme:light){:root{--bg:#f4f6fb;--fg:#16203a;--dim:#53607e;--acc:#a86f00}}
+*{box-sizing:border-box}
+.me{--acc:#fdb913;--gold:#fdb913;position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:1.5rem;align-items:center;
+  margin-bottom:2.6rem;padding:2.4rem 2.2rem 0;border-radius:28px;overflow:hidden;
+  background:radial-gradient(44rem 22rem at 0 0,#2f4b8a55,transparent),linear-gradient(135deg,#142447,#0b1020);
+  border:1px solid #fdb91340;color:#f1f4ff}
+.me .txt{padding-bottom:2.4rem;min-width:0}
+.hi{color:var(--gold);font-weight:700;letter-spacing:.02em;margin:0}
+.me h1{font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1.1;margin:.3rem 0 .8rem}
+.me .bio{color:#b8c3e6;margin:0 0 1.1rem;max-width:34rem}
+.loc{display:inline-block;color:#b8c3e6;font-size:.9rem;margin-bottom:.4rem}
+.me .tag{color:#f1f4ff;border-color:#f1f4ff40}
+.me .pr .tag{color:var(--gold);border-color:#fdb91370}
+.pr{display:flex;gap:.4rem;flex-wrap:wrap;margin:.6rem 0}
+.stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin:1.3rem 0 1.2rem}
+.stat b{display:block;font-size:1.9rem;line-height:1;color:var(--gold)}.stat span{font-size:.8rem;color:#b8c3e6;text-transform:uppercase;letter-spacing:.05em}
+.links{display:flex;gap:.6rem;flex-wrap:wrap}
+.links a{padding:.35rem 1.1rem;border:1px solid var(--gold);border-radius:99px;text-decoration:none;font-size:.92rem;color:var(--gold)}
+.links a:first-child{background:var(--gold);color:#1a1405;font-weight:700}.links a:hover{filter:brightness(1.15)}
+.pic{align-self:end;position:relative;display:flex;justify-content:center}
+.pic img{position:relative;width:min(100%,24rem);aspect-ratio:1;object-fit:cover;object-position:top;display:block}
+.do{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));margin:-.9rem 0 2.6rem}
+.do div{padding:1rem 1.1rem;border-radius:16px;background:color-mix(in srgb,var(--fg) 5%,var(--bg));border-left:4px solid #fdb913}
+.do h3{margin:0 0 .2rem;font-size:1rem}.do p{margin:0;color:var(--dim);font-size:.92rem}
+h2.sec{font-size:1.3rem;margin:0 0 .2rem}
+@media(max-width:46rem){.me{grid-template-columns:1fr;padding:1.8rem 1.4rem 0}.pic{order:-1;max-width:15rem;margin:0 auto}.me .txt{padding-bottom:1.8rem}}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
-main{max-width:46rem;margin:0 auto;padding:2.5rem 1.2rem 4rem}
-h1{margin:0}p.sub{color:var(--dim);margin:.2rem 0 1.6rem}
-.grid{display:grid;gap:1rem}
-a.card{display:flex;gap:1rem;align-items:center;background:var(--card);border-radius:16px;padding:1rem;text-decoration:none;color:inherit;border:1px solid #ffffff14}
-a.card:hover{border-color:var(--acc)}
-.card img{width:72px;height:72px;border-radius:16px;flex:none;background:#0003}
-.card h2{margin:0;font-size:1.1rem}.card p{margin:.15rem 0 0;color:var(--dim);font-size:.95rem}
-.tag{display:inline-block;font-size:.75rem;color:var(--acc);border:1px solid currentColor;border-radius:99px;padding:0 .5rem;margin-left:.4rem;vertical-align:middle}
-footer{color:var(--dim);font-size:.85rem;margin-top:2rem}a{color:var(--acc)}
+main{max-width:60rem;margin:0 auto;padding:2.5rem 1.2rem 4rem}
+h1{margin:0;font-size:2rem}p.sub{color:var(--dim);margin:.2rem 0 1.4rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chips button{font:inherit;font-size:.85rem;color:var(--fg);background:none;border:1px solid #8884;border-radius:99px;padding:.2rem .9rem;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--acc);color:#1a1405;border-color:var(--acc);font-weight:700}
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr))}
+a.card{position:relative;display:flex;flex-direction:column;overflow:hidden;border-radius:20px;text-decoration:none;
+  color:var(--fg);background:var(--bg);border:1px solid color-mix(in srgb,var(--acc) 35%,transparent);transition:transform .15s,box-shadow .15s}
+a.card:hover,a.card:focus-visible{transform:translateY(-3px);box-shadow:0 12px 32px color-mix(in srgb,var(--acc) 35%,transparent);outline:none}
+a.card[hidden]{display:none}
+a.card.feat{grid-column:1/-1;flex-direction:row}
+.banner{aspect-ratio:2/1;background:color-mix(in srgb,var(--acc) 25%,var(--bg)) center/cover no-repeat}
+.feat .banner{flex:1.3;aspect-ratio:auto;min-height:15rem}
+.body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.3rem;flex:1}
+.feat .body{justify-content:center;padding:1.6rem}
+.head{display:flex;gap:.8rem;align-items:center}
+.head img{width:52px;height:52px;border-radius:14px;flex:none}
+.card h2{margin:0;font-size:1.1rem;line-height:1.2}.feat h2{font-size:1.5rem}
+.card p{margin:0;color:var(--dim);font-size:.95rem}
+.meta{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.4rem}
+.tag{font-size:.72rem;color:var(--acc);border:1px solid currentColor;border-radius:99px;padding:0 .55rem;text-transform:uppercase;letter-spacing:.04em}
+.tag.live{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:700}
+.cta{margin-top:.6rem;color:var(--acc);font-weight:700;font-size:.95rem}
+footer{color:var(--dim);font-size:.85rem;margin-top:2.5rem}a{color:var(--acc)}
+@media(max-width:40rem){a.card.feat{flex-direction:column}.feat .banner{aspect-ratio:2/1;min-height:0}}
+@media(prefers-reduced-motion:reduce){a.card{transition:none}a.card:hover{transform:none}}
 </style>
 </head>
 <body>
 <main>
-<h1>MAsif786</h1>
-<p class="sub">Games and apps. Each project has its own page and privacy policy.</p>
+<section class="me" id="me" aria-label="About"><noscript><h1>MAsif786</h1></noscript></section>
+<section class="do" id="do" aria-label="What I do"></section>
+<h2 class="sec">Projects</h2>
+<p class="sub">Each project has its own page, look and privacy policy.</p>
+<div class="chips" id="chips" role="group" aria-label="Filter projects"></div>
 <div class="grid" id="list"><noscript>Enable JavaScript to see the project list, or open <a href="projects.json">projects.json</a>.</noscript></div>
 <footer>Source: <a href="https://github.com/MAsif786">github.com/MAsif786</a></footer>
 </main>
 <script>
-fetch('projects.json').then(r=>r.json()).then(items=>{
-  const list=document.getElementById('list');
-  items.forEach(p=>{
-    const a=document.createElement('a');a.className='card';a.href=p.slug+'/';
-    const img=document.createElement('img');img.alt='';if(p.icon)img.src=p.slug+'/'+p.icon;
-    const d=document.createElement('div');
-    const h=document.createElement('h2');h.textContent=p.title;
-    if(p.status){const s=document.createElement('span');s.className='tag';s.textContent=p.status;h.appendChild(s);}
-    const t=document.createElement('p');t.textContent=p.tagline||p.description||'';
-    d.append(h,t);a.append(img,d);list.appendChild(a);
+const ORDER={live:0,beta:1,soon:2};
+const LABEL={live:'Live',beta:'Beta',soon:'Coming soon'};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
+const me=document.getElementById('me');
+const loadProjects=fetch('projects.json').then(r=>r.json());
+fetch('profile.json').then(r=>r.json()).then(async f=>{
+  const items=await loadProjects.catch(()=>[]);
+  me.textContent='';
+  const t=el('div','txt');
+  t.append(el('p','hi',f.greeting||f.name),el('h1',null,f.headline||f.role));
+  if(f.bio)t.append(el('p','bio',f.bio));
+  if(f.location)t.append(el('span','loc','\ud83d\udccd '+f.location+' \u00b7 '+f.role));
+  if(f.principles&&f.principles.length){const p=el('div','pr');f.principles.forEach(k=>p.append(el('span','tag',k)));t.append(p);}
+  const st=el('div','stats'),add=(n,l)=>{const s=el('div','stat');s.append(el('b',null,String(n)),el('span',null,l));st.append(s);};
+  add(items.length,'Projects');
+  const live=items.filter(i=>i.status==='live').length;if(live)add(live,'Live on Play');
+  if(f.since)add(new Date().getFullYear()-f.since,'Years building');
+  t.append(st);
+  if(f.links&&f.links.length){const l=el('div','links');f.links.forEach(k=>{const a=el('a',null,k.label);a.href=k.url;l.append(a);});t.append(l);}
+  me.append(t);
+  if(f.avatar){const w=el('div','pic'),i=el('img');i.alt=f.name+' portrait';i.src=f.avatar;w.append(i);me.append(w);}
+  const dd=document.getElementById('do');
+  (f.do||[]).forEach(x=>{const c=el('div');c.append(el('h3',null,x.title),el('p',null,x.text));dd.append(c);});
+}).catch(()=>{me.hidden=true;});
+loadProjects.then(items=>{
+  items.sort((a,b)=>(ORDER[a.status]??9)-(ORDER[b.status]??9));
+  const list=document.getElementById('list'),chips=document.getElementById('chips'),cards=[];
+  items.forEach((p,i)=>{
+    const t=p.theme||{},a=el('a','card'+(i===0?' feat':''));a.href=p.slug+'/';a.dataset.kind=p.kind||'other';
+    ['bg','fg','dim','acc'].forEach(k=>{if(t[k])a.style.setProperty('--'+k,t[k]);});
+    const img=p.hero||p.icon;
+    const ban=el('div','banner');if(img)ban.style.backgroundImage='url("'+p.slug+'/'+img+'")';
+    ban.setAttribute('role','presentation');
+    const body=el('div','body'),head=el('div','head');
+    if(p.icon){const ic=el('img');ic.alt='';ic.src=p.slug+'/'+p.icon;head.append(ic);}
+    head.append(el('h2',null,p.title));
+    const meta=el('div','meta');
+    if(p.status)meta.append(el('span','tag '+p.status,LABEL[p.status]||p.status));
+    if(p.kind)meta.append(el('span','tag',p.kind));
+    if(p.platform)meta.append(el('span','tag',p.platform));
+    body.append(head,el('p',null,p.tagline||p.description||''),meta,el('span','cta','Open project \u2192'));
+    a.append(ban,body);list.append(a);cards.push(a);
   });
+  const kinds=[...new Set(items.map(p=>p.kind||'other'))];
+  if(kinds.length>1){
+    const mk=(k,label)=>{const b=el('button',null,label);b.setAttribute('aria-pressed',k==='all');
+      b.onclick=()=>{chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+        let first=true;cards.forEach(c=>{const show=k==='all'||c.dataset.kind===k;c.hidden=!show;
+          c.classList.toggle('feat',show&&first);if(show)first=false;});};
+      chips.append(b);};
+    mk('all','All');kinds.forEach(k=>mk(k,k.charAt(0).toUpperCase()+k.slice(1)+'s'));
+  }
 }).catch(()=>{document.getElementById('list').textContent='Could not load the project list.';});
 </script>
 </body>

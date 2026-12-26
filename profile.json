@@ -1,0 +1,55 @@
+{
+  "name": "Muhammad Asif",
+  "handle": "MAsif786",
+  "role": "Backend developer",
+  "location": "Okara, Pakistan",
+  "since": 2016,
+  "avatar": "media/avatar.png",
+  "bio": "My projects run on your phone, ask for as little as they can, and come with a privacy policy written in plain language.",
+  "skills": [
+    "Python",
+    "Kotlin",
+    "Godot / GDScript",
+    "JavaScript",
+    "TypeScript",
+    "Rust",
+    "PHP"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/MAsif786"
+    },
+    {
+      "label": "About me",
+      "url": "https://about.me/i.am.muhammadasif"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:snew3110@gmail.com"
+    }
+  ],
+  "greeting": "Hi, I'm Asif, but call me Ace.",
+  "headline": "I build backends for a living, and small Android games, apps and tools for fun.",
+  "do": [
+    {
+      "title": "Backend",
+      "text": "APIs, data and services in Python, plus the occasional Rust and PHP."
+    },
+    {
+      "title": "Android apps & games",
+      "text": "Kotlin apps and Godot games, designed to work offline."
+    },
+    {
+      "title": "Tools & experiments",
+      "text": "Small utilities that do one job well, from machine monitoring to motion games."
+    }
+  ],
+  "principles": [
+    "Private by default",
+    "Works offline",
+    "No account needed",
+    "Plain-language privacy policy"
+  ],
+  "nickname": "Ace"
+}
