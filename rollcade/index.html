@@ -3,11 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rollcade: Motion Games</title>
-<meta name="description" content="Your phone is the controller.">
-<meta property="og:title" content="Rollcade: Motion Games">
-<meta property="og:description" content="Your phone is the controller.">
+<!--meta:start-->
+<title>Rollcade: Motion Games · Android game · APEX ZENKAI</title>
+<meta name="description" content="Your phone is the controller. Game for Android by APEX ZENKAI. Coming soon.">
+<link rel="canonical" href="https://masif786.github.io/rollcade/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="APEX ZENKAI">
+<meta property="og:title" content="Rollcade: Motion Games · Android game · APEX ZENKAI">
+<meta property="og:description" content="Your phone is the controller. Game for Android by APEX ZENKAI. Coming soon.">
+<meta property="og:url" content="https://masif786.github.io/rollcade/">
 <meta property="og:image" content="https://masif786.github.io/rollcade/media/hero.png">
+<meta property="og:image:alt" content="Rollcade: Motion Games">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rollcade: Motion Games · Android game · APEX ZENKAI">
+<meta name="twitter:description" content="Your phone is the controller. Game for Android by APEX ZENKAI. Coming soon.">
+<meta name="twitter:image" content="https://masif786.github.io/rollcade/media/hero.png">
+<meta name="twitter:image:alt" content="Rollcade: Motion Games">
+<meta name="theme-color" content="#1b1740">
+<link rel="icon" type="image/png" href="media/icon.png">
+<link rel="apple-touch-icon" href="media/icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Rollcade: Motion Games",
+  "url": "https://masif786.github.io/rollcade/",
+  "description": "Your phone is the controller.",
+  "operatingSystem": "Android",
+  "applicationCategory": "GameApplication",
+  "image": "https://masif786.github.io/rollcade/media/icon.png",
+  "author": {
+    "@type": "Person",
+    "name": "Muhammad Asif",
+    "url": "https://masif786.github.io/"
+  }
+}
+</script>
+<!--meta:end-->
 <style>
 :root{--bg:#0b0f1a;--fg:#e8eefc;--dim:#98a4c0;--acc:#5fd8ff}
 @media(prefers-color-scheme:light){:root{--bg:#f4f6fb;--fg:#16203a;--dim:#53607e;--acc:#0a7fb0}}
@@ -21,12 +55,16 @@ footer{color:var(--dim);font-size:.9rem;margin-top:2rem}
 <!-- theme:start --><style>:root{--bg:#1b1740;--fg:#fff4ea;--dim:#bcb3e0;--acc:#ff8a2a;--card:#272058}body{font-family:ui-rounded,"SF Pro Rounded","Nunito","Varela Round",system-ui,sans-serif;background:radial-gradient(70rem 32rem at 50% -8%,color-mix(in srgb,var(--acc) 24%,transparent),transparent),var(--bg);color:var(--fg)}img.icon{box-shadow:0 8px 28px color-mix(in srgb,var(--acc) 40%,transparent)}img.hero{box-shadow:0 14px 40px #0004}.btn{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:700}</style><!-- theme:end -->
 <style>/*layout*/
 .info,.shot{min-width:0}
+.info .status{display:inline-block;margin:0 0 1rem;padding:.2rem .85rem;border:1px solid var(--acc);border-radius:99px;color:var(--acc);font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.5}
+.info .status.live{background:var(--acc);color:var(--bg)}
+.info .status.live::before{content:"";display:inline-block;width:.5em;height:.5em;margin-right:.5em;border-radius:50%;background:currentColor;vertical-align:.05em}
+.info .status.soon{border-style:dashed}
 @media(min-width:60rem){
 body{min-height:100vh;display:flex}
 main{max-width:76rem;width:100%;min-height:100vh;margin:auto;padding:1.5rem 2.5rem;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:3.5rem;align-items:center;text-align:left}
 .info img.icon{width:84px;height:84px}
 .info h1{font-size:clamp(2rem,3.4vw,2.8rem);line-height:1.1;margin:.5rem 0 .3rem}
-.info p.tag{font-size:1.1rem;margin:0 0 1rem}
+.info p.tag{font-size:1.1rem;margin:0 0 .7rem}
 .info p{font-size:1rem;line-height:1.55}
 .info footer{margin-top:1rem}
 .shot{display:flex;flex-direction:column;gap:1rem;justify-content:center}
@@ -42,7 +80,7 @@ main{max-width:76rem;width:100%;min-height:100vh;margin:auto;padding:1.5rem 2.5r
 main{display:flex;flex-direction:column}
 .info,.shot{display:contents}
 .info>*{order:5}
-.info>img.icon{order:1;align-self:center}.info>h1{order:2}.info>p.tag{order:3}
+.info>img.icon{order:1;align-self:center}.info>h1{order:2}.info>p.tag{order:3}.info>p.status{order:3;align-self:center}
 .shot>img.hero{order:4}.shot>:not(img){order:6}
 .info>p:has(a[href="privacy.html"]){order:8}.info>footer{order:9}
 }
@@ -54,6 +92,7 @@ main{display:flex;flex-direction:column}
 <img class="icon" src="media/icon.png" alt="Rollcade: Motion Games icon">
 <h1>Rollcade: Motion Games</h1>
 <p class="tag">Your phone is the controller.</p>
+<p class="status soon">Coming soon</p>
 <p>Tilt, bounce, flick, swing and point your phone in six short party games against the computer.</p>
 <p><a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms of service</a> &middot; <a href="mailto:snew3110@gmail.com">Contact the developer</a></p>
 <footer>Android &middot; made by MAsif786 &middot; <a href="../">More projects</a></footer>
