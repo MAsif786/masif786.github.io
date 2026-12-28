@@ -104,7 +104,7 @@
     "tagline": "Your phone is the controller.",
     "description": "Tilt, bounce, flick, swing and point your phone in six short party games against the computer.",
     "platform": "Android",
-    "status": "soon",
+    "status": "beta",
     "icon": "media/icon.png",
     "storeUrl": "",
     "kind": "game",

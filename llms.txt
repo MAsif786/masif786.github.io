@@ -10,7 +10,7 @@ Lahore, Pakistan · Software engineer · APEX ZENKAI studio
 - [Wi-Fi Battle Arena](https://masif786.github.io/wifi-battle-arena/): A family-friendly 2D fighting game starring a cute couple. Status: live. Android. Google Play: https://play.google.com/store/apps/details?id=game.bubuvsdudu. Privacy policy: https://masif786.github.io/wifi-battle-arena/privacy.html.
 - [Blip: World of Signals](https://masif786.github.io/blip/): Your phone is a world of signals. Status: beta. Android. Privacy policy: https://masif786.github.io/blip/privacy.html.
 - [MachineDost](https://masif786.github.io/machinedost/): Your phone listens to your machines. Status: beta. Android. Privacy policy: https://masif786.github.io/machinedost/privacy.html.
-- [Rollcade: Motion Games](https://masif786.github.io/rollcade/): Your phone is the controller. Status: soon. Android. Privacy policy: https://masif786.github.io/rollcade/privacy.html.
+- [Rollcade: Motion Games](https://masif786.github.io/rollcade/): Your phone is the controller. Status: beta. Android. Privacy policy: https://masif786.github.io/rollcade/privacy.html.
 
 ## Open source
 
