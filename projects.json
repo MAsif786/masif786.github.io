@@ -116,6 +116,15 @@
       "acc": "#ff8a2a",
       "card": "#272058",
       "font": "rounded"
+    },
+    "beta": {
+      "package": "com.ace.rollcade",
+      "groups": [
+        {
+          "name": "ace-apps",
+          "url": "https://groups.google.com/g/ace-apps"
+        }
+      ]
     }
   }
 ]
