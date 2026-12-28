@@ -20,14 +20,47 @@ h2{margin:1.6rem 0 .4rem}.dim{color:var(--dim);font-size:.9rem}
 footer{color:var(--dim);font-size:.9rem;margin-top:2rem}
 </style>
 <!-- theme:start --><style>:root{--bg:#071f1e;--fg:#e3f4f1;--dim:#8fb5b0;--acc:#4fe0c8;--card:#0d2d2b}body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(70rem 32rem at 50% -8%,color-mix(in srgb,var(--acc) 24%,transparent),transparent),var(--bg);color:var(--fg)}img.icon{box-shadow:0 8px 28px color-mix(in srgb,var(--acc) 40%,transparent)}img.hero{box-shadow:0 14px 40px #0004}.btn{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:700}</style><!-- theme:end -->
+<style>/*layout*/
+.info,.shot{min-width:0}
+@media(min-width:60rem){
+body{min-height:100vh;display:flex}
+main{max-width:76rem;width:100%;min-height:100vh;margin:auto;padding:1.5rem 2.5rem;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:3.5rem;align-items:center;text-align:left}
+.info img.icon{width:84px;height:84px}
+.info h1{font-size:clamp(2rem,3.4vw,2.8rem);line-height:1.1;margin:.5rem 0 .3rem}
+.info p.tag{font-size:1.1rem;margin:0 0 1rem}
+.info p{font-size:1rem;line-height:1.55}
+.info footer{margin-top:1rem}
+.shot{display:flex;flex-direction:column;gap:1rem;justify-content:center}
+.shot img.hero{margin:0;width:100%;max-height:calc(100vh - 14rem);object-fit:contain}
+.shot h2{font-size:1.15rem;margin:.4rem 0 0}
+.shot p,.shot li{font-size:.93rem;line-height:1.5}
+.shot>h2,.shot>p{margin:0}
+.shot ol{margin:0;padding-left:1.2rem}
+.shot:has(h2) img.hero{max-height:calc(100vh - 26rem)}
+}
+@media(min-width:60rem) and (max-height:720px){main{padding-block:1rem}.info img.icon{width:68px;height:68px}}
+@media(max-width:59.99rem){
+main{display:flex;flex-direction:column}
+.info,.shot{display:contents}
+.info>*{order:5}
+.info>img.icon{order:1;align-self:center}.info>h1{order:2}.info>p.tag{order:3}
+.shot>img.hero{order:4}.shot>:not(img){order:6}
+.info>p:has(a[href="privacy.html"]){order:8}.info>footer{order:9}
+}
+</style>
 </head>
 <body>
 <main>
+<div class="info">
 <img class="icon" src="media/icon.png" alt="MachineDost icon">
 <h1>MachineDost</h1>
 <p class="tag">Your phone listens to your machines.</p>
-<img class="hero" src="media/hero.png" alt="MachineDost">
 <p>MachineDost turns your phone into a machine-health monitor. Place it on a pump, motor, generator or fridge; it learns what healthy sounds and feels like and warns you when something changes. Works offline, English and Urdu, and everything stays on your phone.</p>
+<p><a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms of service</a> &middot; <a href="mailto:snew3110@gmail.com">Contact the developer</a></p>
+<footer>Android &middot; made by MAsif786 &middot; <a href="../">More projects</a></footer>
+</div>
+<div class="shot">
+<img class="hero" src="media/hero.png" alt="MachineDost">
 <h2>Join the beta</h2>
 <p>MachineDost is in a closed beta on Google Play. To get access:</p>
 <ol style="text-align:left;display:inline-block;margin:0 0 1rem">
@@ -36,8 +69,7 @@ footer{color:var(--dim);font-size:.9rem;margin-top:2rem}
 <li>Install it from <a href="https://play.google.com/store/apps/details?id=com.machinedost.app">Google Play</a>.</li>
 </ol>
 <p class="dim">Android 8.0 or newer. The links work once the beta is open; group access can take a few minutes to reach Google Play.</p>
-<p><a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms of service</a> &middot; <a href="mailto:snew3110@gmail.com">Contact the developer</a></p>
-<footer>Android &middot; made by MAsif786 &middot; <a href="../">More projects</a></footer>
+</div>
 </main>
 <!--cfwa:start-->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e952f6763b384f209d9a95983a7d27b7"}'></script>
