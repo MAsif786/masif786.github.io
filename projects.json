@@ -17,6 +17,15 @@
       "acc": "#5fd8ff",
       "card": "#131a2b",
       "font": "system"
+    },
+    "beta": {
+      "package": "com.blip.game",
+      "groups": [
+        {
+          "name": "ace-apps",
+          "url": "https://groups.google.com/g/ace-apps"
+        }
+      ]
     }
   },
   {
@@ -57,6 +66,16 @@
       "acc": "#4fe0c8",
       "card": "#0d2d2b",
       "font": "system"
+    },
+    "beta": {
+      "package": "com.machinedost.app",
+      "groups": [
+        {
+          "name": "ace-apps",
+          "url": "https://groups.google.com/g/ace-apps"
+        }
+      ],
+      "minAndroid": "8.0"
     }
   },
   {
