@@ -143,5 +143,25 @@
         }
       ]
     }
+  },
+  {
+    "slug": "pehra",
+    "title": "Pehra",
+    "tagline": "An old phone that watches your shop or home at night.",
+    "description": "Turns an old phone into a night guard that listens for break-ins, then calls and texts the people you trust.",
+    "platform": "Android",
+    "status": "soon",
+    "kind": "",
+    "icon": "",
+    "hero": "",
+    "storeUrl": "",
+    "theme": {
+      "bg": "#0b0f1a",
+      "fg": "#e8eefc",
+      "dim": "#98a4c0",
+      "acc": "#5fd8ff",
+      "card": "#131a2b",
+      "font": "system"
+    }
   }
 ]

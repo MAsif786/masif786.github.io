@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pehra - Privacy Policy</title>
+<style>
+:root{--bg:#fff;--fg:#1c1c24;--mut:#555;--line:#ddd;--acc:#3a5bd9}
+@media(prefers-color-scheme:dark){:root{--bg:#101018;--fg:#e8e8f0;--mut:#a0a0b0;--line:#33334a;--acc:#8fa8ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:1rem 1.1rem 3rem}
+h1{font-size:1.7rem}h2{font-size:1.2rem;margin-top:2rem;border-bottom:1px solid var(--line);padding-bottom:.2rem}
+a{color:var(--acc)}.mut{color:var(--mut)}
+.w{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:34rem}
+th,td{border:1px solid var(--line);padding:.4rem .5rem;text-align:left;vertical-align:top;font-size:.92rem}
+</style>
+<style>/*mobile*/table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}th,td{min-width:6.5rem}img,video{max-width:100%;height:auto}</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy: Pehra</h1>
+<p class="mut">Last updated 2026-12-30</p>
+
+<h2>1. Who we are and contact</h2>
+<p>Pehra (package com.pehra.app) is an Android app made by APEX ZENKAI in Lahore, Pakistan.
+Questions, access or deletion requests: <a href="mailto:snew3110@gmail.com">snew3110@gmail.com</a>.</p>
+
+<h2>2. What the app does</h2>
+<p>Pehra turns an old phone into a night guard for a shop or home. One phone, the <strong>Sensor</strong>, listens for sounds such as cutting, hammering, breaking glass and shutters, feels shaking, and notices if it is moved, covered or unplugged. If it decides there is a likely break-in it sends an SMS and calls the people the owner chose, and it can sound a siren. Other phones, the <strong>Receivers</strong> (owner, family, market guard), show the status of each place and receive alerts.</p>
+<p>The app is for people aged 18 and over. It needs no account or sign-up. A Sensor works on its own: it watches, and sends SMS and calls through the phone's SIM, with no internet and no online service.</p>
+
+<h2>3. What the app accesses and why</h2>
+<div class="w"><table>
+<tr><th>Access</th><th>Why</th><th>What happens to it</th></tr>
+<tr><td>Microphone</td><td>The Sensor listens for the sounds of a break-in while watching is switched on. A notification shows that it is listening.</td><td>Analysed live on the phone. Sound is not uploaded and not kept, except in the recorder tool below.</td></tr>
+<tr><td>Motion sensors</td><td>Feel shaking and detect that the phone is moved or tilted. No permission needed.</td><td>Used live on the phone.</td></tr>
+<tr><td>Send SMS</td><td>Sends an alert text to the emergency contacts the owner entered, only during an alarm.</td><td>The text travels through your mobile carrier, who may charge for it. The app never reads your messages.</td></tr>
+<tr><td>Phone calls</td><td>Calls the emergency contacts the owner entered, only during an alarm, and lets you dial the police (15) from the alarm screen.</td><td>Handled by the phone and your carrier. The app never reads your call log.</td></tr>
+<tr><td>Notifications</td><td>Shows that watching is on, and shows alerts on Receiver phones.</td><td>Alerts for Receivers arrive by push (section 5).</td></tr>
+<tr><td>Foreground service, wake lock, start at boot</td><td>Keep watching all night and resume after a restart.</td><td>No data is collected by these.</td></tr>
+<tr><td>Internet</td><td>Syncs a place with its Receivers (section 5). The Sensor still watches and sends SMS and calls without internet.</td><td>See section 5.</td></tr>
+</table></div>
+
+<h2>4. What is kept on your phone</h2>
+<ul>
+<li>Your settings, the place name, the emergency contacts' phone numbers, your secret key (kept as a salted hash, not the key itself), and what the Sensor has learned about a normal night (how often each kind of sound and how strong shaking is, hour by hour).</li>
+<li><strong>Contact numbers never leave the phone</strong> except as the number that an alert SMS or call is sent to.</li>
+<li>The recorder tool, if you use it, saves sound clips on the phone. They stay there unless you choose to export them yourself.</li>
+<li><strong>To delete:</strong> uninstall the app, or clear its storage in Android settings.</li>
+</ul>
+
+<h2>5. What is sent to the cloud</h2>
+<p><strong>A Sensor phone sends nothing online until its owner links a monitoring phone</strong> by making an invite code. Before that, it never signs in anywhere and no data about it leaves the phone. Linking a phone, or setting a phone up as a Receiver, uses Google Firebase (anonymous sign-in, Cloud Firestore, Cloud Messaging) and a small Cloudflare Worker that sends push alerts. This is what is sent:</p>
+<div class="w"><table>
+<tr><th>Data</th><th>Why</th></tr>
+<tr><td>An anonymous user id made by Firebase (no name, no email, no phone number)</td><td>So the right phones can read a place and write to it.</td></tr>
+<tr><td>The place name and kind (shop, home, godown or office), as you typed it</td><td>To show the place on Receiver phones.</td></tr>
+<tr><td>Status (safe, check, alarm, off), battery level, whether SMS is ready, and the time of the last signal</td><td>To show that the place is working, and to tell Receivers when a Sensor goes quiet.</td></tr>
+<tr><td>Alarm and warning events: the time and the kinds of sound or tamper that were noticed (such as "cutting" or "moved"), and whether a Receiver marked it real or false</td><td>To raise alerts and keep a history.</td></tr>
+<tr><td>Which phones belong to a place, their role (owner, family, guard) and the 8-digit invite code used to join</td><td>To control who can see a place. A code works for one hour.</td></tr>
+<tr><td>A push token for each Receiver phone (the Receiver turns push on when it joins a place)</td><td>To deliver alerts when the app is closed.</td></tr>
+</table></div>
+<p><strong>Not sent:</strong> audio, your contacts' phone numbers, your location, your messages, your call log, photos or payments.</p>
+<p>Data is encrypted in transit. Only phones that have joined a place can read it, and only the Sensor phone can write its status and events. To send a push, the Sensor sends the Cloudflare Worker its anonymous sign-in token and the place and event ids; Cloudflare may keep ordinary request logs such as the IP address. Google and Cloudflare act as our processors.</p>
+<p><strong>How long we keep it:</strong> until you ask us to delete it. To remove a place and everything stored for it, email us from the address above with the place name; we delete it from the cloud. Removing the app from a phone does not by itself delete cloud records.</p>
+
+<h2>6. No sale of data</h2>
+<p>We do not sell personal data. The services in section 5 are used only to run the app.</p>
+
+<h2>7. Safety notice</h2>
+<p>Pehra helps you notice trouble. It is not a certified alarm system and cannot promise to detect every break-in or to deliver every alert. In an emergency, call the police on 15.</p>
+
+<h2>8. Children</h2>
+<p>Pehra is not designed for children and is for people aged 18 and over.</p>
+
+<h2>9. Changes</h2>
+<p>If this policy changes, the date at the top changes. Material changes are described in the app's release notes.</p>
+
+<h2>10. Your choices and rights</h2>
+<p>You can stop the Sensor at any time, deny any permission in Android settings, and ask us for a copy of your data or for its deletion by email. We reply within 30 days.</p>
+</main>
+</body>
+</html>

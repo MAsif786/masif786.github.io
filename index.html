@@ -286,6 +286,17 @@ a.card:hover .go,a.card:focus-visible .go{opacity:1}
       "image": "https://masif786.github.io/rollcade/media/icon.png"
     },
     {
+      "@type": "SoftwareApplication",
+      "name": "Pehra",
+      "url": "https://masif786.github.io/pehra/",
+      "description": "An old phone that watches your shop or home at night.",
+      "applicationCategory": "MobileApplication",
+      "operatingSystem": "Android",
+      "author": {
+        "@id": "https://masif786.github.io/#me"
+      }
+    },
+    {
       "@type": "SoftwareSourceCode",
       "name": "avge-engine",
       "codeRepository": "https://github.com/MAsif786/avge-engine",
@@ -416,6 +427,7 @@ a.card:hover .go,a.card:focus-visible .go{opacity:1}
 <li><a href="https://masif786.github.io/blip/">Blip: World of Signals</a>: Your phone is a world of signals. (beta, Android) <a href="https://masif786.github.io/blip/privacy.html">Privacy policy</a></li>
 <li><a href="https://masif786.github.io/machinedost/">MachineDost</a>: Your phone listens to your machines. (beta, Android) <a href="https://masif786.github.io/machinedost/privacy.html">Privacy policy</a></li>
 <li><a href="https://masif786.github.io/rollcade/">Rollcade: Motion Games</a>: Your phone is the controller. (beta, Android) <a href="https://masif786.github.io/rollcade/privacy.html">Privacy policy</a></li>
+<li><a href="https://masif786.github.io/pehra/">Pehra</a>: An old phone that watches your shop or home at night. (soon, Android) <a href="https://masif786.github.io/pehra/privacy.html">Privacy policy</a></li>
 </ul><h2>Open source</h2><ul>
 <li><a href="https://github.com/MAsif786/avge-engine" target="_blank" rel="noopener">avge-engine</a> (Python): Vector illustration tools for AI agents, served as an MCP server. Outputs clean, editable SVG.</li>
 <li><a href="https://github.com/MAsif786/intentc" target="_blank" rel="noopener">intentc</a> (Rust): Compiles a short intent definition into a layered Python backend: models, routes, rules, auth and tests.</li>
@@ -457,7 +469,7 @@ fetch('profile.json',{cache:'no-cache'}).then(r=>r.json()).then(async f=>{
   if(f.since)add(new Date().getFullYear()-f.since,'Years building');
   t.append(st);
   const foot=el('div','foot');
-  if(f.links&&f.links.length){const l=el('div','links');f.links.forEach(k=>{const a=el('a',null,k.label);a.href=k.url;if(!/^mailto:/.test(k.url)){a.target='_blank';a.rel='noopener';}l.append(a);});foot.append(l);}
+  if(f.links&&f.links.length){const l=el('div','links');f.links.forEach(k=>{const a=el('a',null,k.label);a.href=k.url;l.append(a);});foot.append(l);}
   t.append(foot);
   me.append(t);
   if(f.avatar){const w=el('div','pic'),i=el('img');i.alt=f.name+' portrait';i.src=f.avatar;w.append(i);me.append(w);}
@@ -491,7 +503,7 @@ Promise.all([loadProjects,loadProfile]).then(([items,prof])=>{
   else document.getElementById('pc').textContent=items.length-1;
   const repos=prof.repos||[],ol=document.getElementById('osslist');
   repos.forEach(r=>{
-    const a=el('a','row');a.href=r.url;a.target='_blank';a.rel='noopener';
+    const a=el('a','row');a.href=r.url;a.rel='noopener';
     const top=el('div','top');top.append(el('b',null,r.name));
     if(r.role)top.append(el('span','tag live',r.role));
     top.append(el('span','kl',r.lang));
