@@ -105,7 +105,15 @@
       "acc": "#ffd24a",
       "card": "#1c3163",
       "font": "rounded"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-29",
+        "title": "New arenas: Taj Mahal, Lahore Fort and Chichen Itza",
+        "text": "Fight in famous places! New arenas: Taj Mahal, Lahore Fort and Chichen Itza, plus the Sunny Meadow. Your arena is picked for your country, and you can choose any in Settings. New shooting-star hearts drop in and land on the floor. Easier menus: Settings in three tabs, a clearer fighter screen, readable results. Optional play reminders. Calm effects is now \"Reduce motion\".",
+        "store": true
+      }
+    ]
   },
   {
     "slug": "rollcade",
