@@ -59,31 +59,39 @@ footer{color:var(--dim);font-size:.9rem;margin-top:2rem}
 .info .status.live{background:var(--acc);color:var(--bg)}
 .info .status.live::before{content:"";display:inline-block;width:.5em;height:.5em;margin-right:.5em;border-radius:50%;background:currentColor;vertical-align:.05em}
 .info .status.soon{border-style:dashed}
-.info .latest{margin:.1rem 0 .9rem;font-size:.9rem;opacity:.85}.info .latest strong{color:var(--acc);margin-right:.3rem}
+html{min-height:100%}body{min-height:100vh}
+.updates{text-align:left;margin-top:.4rem}
+.updates h2{margin:0 0 .3rem}
+.tl{list-style:none;margin:.7rem 0 0;padding:0 0 0 1.2rem;border-left:2px solid color-mix(in srgb,var(--acc) 40%,transparent)}
+.tl li{position:relative;margin:0 0 1.3rem;padding:0}
+.tl li::before{content:"";position:absolute;left:calc(-1.2rem - 6px);top:.3rem;width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.tl time{font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}
+.tl h3{margin:.15rem 0 .25rem;font-size:1.08rem}.tl p{margin:.3rem 0}
+.updates.follow{padding:1rem 1.2rem;border:1px dashed color-mix(in srgb,var(--acc) 50%,transparent);border-radius:1rem}
+.updates.follow p{margin:.3rem 0 .6rem}
 @media(min-width:60rem){
-body{min-height:100vh;display:flex}
-main{max-width:76rem;width:100%;min-height:100vh;margin:auto;padding:1.5rem 2.5rem;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:3.5rem;align-items:center;text-align:left}
+main{max-width:76rem;width:100%;margin:0 auto;padding:3rem 2.5rem 3rem;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:3.5rem;align-items:start;text-align:left}
 .info img.icon{width:84px;height:84px}
 .info h1{font-size:clamp(2rem,3.4vw,2.8rem);line-height:1.1;margin:.5rem 0 .3rem}
 .info p.tag{font-size:1.1rem;margin:0 0 .7rem}
 .info p{font-size:1rem;line-height:1.55}
 .info footer{margin-top:1rem}
-.shot{display:flex;flex-direction:column;gap:1rem;justify-content:center}
-.shot img.hero{margin:0;width:100%;max-height:calc(100vh - 14rem);object-fit:contain}
+.shot{display:flex;flex-direction:column;gap:1.1rem}
+.shot img.hero{margin:0;width:100%;object-fit:contain}
 .shot h2{font-size:1.15rem;margin:.4rem 0 0}
 .shot p,.shot li{font-size:.93rem;line-height:1.5}
 .shot>h2,.shot>p{margin:0}
 .shot ol{margin:0;padding-left:1.2rem}
-.shot:has(h2) img.hero{max-height:calc(100vh - 26rem)}
 }
-@media(min-width:60rem) and (max-height:720px){main{padding-block:1rem}.info img.icon{width:68px;height:68px}}
+@media(min-width:60rem) and (min-height:700px){.info{position:sticky;top:2.5rem}}
 @media(max-width:59.99rem){
 main{display:flex;flex-direction:column}
 .info,.shot{display:contents}
 .info>*{order:5}
 .info>img.icon{order:1;align-self:center}.info>h1{order:2}.info>p.tag{order:3}.info>p.status{order:3;align-self:center}
 .shot>img.hero{order:4}.shot>:not(img){order:6}
-.info>p.latest{order:7}.info>p:has(a[href="privacy.html"]){order:8}.info>footer{order:9}
+.info>p:has(a[href="privacy.html"]){order:8}.info>footer{order:9}
+.updates{width:100%;box-sizing:border-box}
 }
 </style>
 </head>
@@ -96,7 +104,7 @@ main{display:flex;flex-direction:column}
 <p class="status beta">Beta</p>
 <p>Tilt, bounce, flick, swing and point your phone in six short party games against the computer.</p>
 <p><a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms of service</a> &middot; <a href="mailto:snew3110@gmail.com">Contact the developer</a></p>
-<footer>Android &middot; made by MAsif786 &middot; <a href="../">More projects</a> &middot; <a class="community" href="https://discord.gg/kRuHpdtFkh" target="_blank" rel="noopener">Join the Discord</a></footer>
+<footer>Android &middot; made by APEX ZENKAI &middot; <a href="../">More projects</a> &middot; <a class="community" href="https://discord.gg/kRuHpdtFkh" target="_blank" rel="noopener">Join the Discord</a></footer>
 </div>
 <div class="shot">
 <img class="hero" src="media/hero.png" alt="Rollcade: Motion Games">
@@ -110,6 +118,9 @@ main{display:flex;flex-direction:column}
 </ol>
 <p class="dim">The links work once the beta is open; group access can take a few minutes to reach Google Play.</p>
 <!--beta:end-->
+<!--updates:start-->
+<section class="updates follow"><h2>Follow Rollcade: Motion Games</h2><p>News, releases and calls for testers about Rollcade: Motion Games are posted on our Discord first.</p><p><a class="btn" href="https://discord.gg/kRuHpdtFkh" target="_blank" rel="noopener">Join the Discord</a></p></section>
+<!--updates:end-->
 </div>
 </main>
 <!--cfwa:start-->
