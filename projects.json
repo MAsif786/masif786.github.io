@@ -36,7 +36,7 @@
     "platform": "Android",
     "status": "live",
     "icon": "media/icon.png",
-    "storeUrl": "https://play.google.com/store/apps/details?id=com.bubududu.lovechase",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.bubududu.lovechase&listing=site",
     "kind": "game",
     "hero": "media/hero.png",
     "theme": {
