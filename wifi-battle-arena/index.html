@@ -60,6 +60,7 @@ footer{color:var(--dim);font-size:.9rem;margin-top:2rem}
 .info .status.live{background:var(--acc);color:var(--bg)}
 .info .status.live::before{content:"";display:inline-block;width:.5em;height:.5em;margin-right:.5em;border-radius:50%;background:currentColor;vertical-align:.05em}
 .info .status.soon{border-style:dashed}
+.info .latest{margin:.1rem 0 .9rem;font-size:.9rem;opacity:.85}.info .latest strong{color:var(--acc);margin-right:.3rem}
 @media(min-width:60rem){
 body{min-height:100vh;display:flex}
 main{max-width:76rem;width:100%;min-height:100vh;margin:auto;padding:1.5rem 2.5rem;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:3.5rem;align-items:center;text-align:left}
@@ -83,7 +84,7 @@ main{display:flex;flex-direction:column}
 .info>*{order:5}
 .info>img.icon{order:1;align-self:center}.info>h1{order:2}.info>p.tag{order:3}.info>p.status{order:3;align-self:center}
 .shot>img.hero{order:4}.shot>:not(img){order:6}
-.info>p:has(a[href="privacy.html"]){order:8}.info>footer{order:9}
+.info>p.latest{order:7}.info>p:has(a[href="privacy.html"]){order:8}.info>footer{order:9}
 }
 </style>
 </head>

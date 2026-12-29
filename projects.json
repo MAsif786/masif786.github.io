@@ -46,7 +46,16 @@
       "acc": "#d94f70",
       "card": "#ffffff",
       "font": "rounded"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-29",
+        "title": "Winter update",
+        "text": "Snow on every street. Update the game on Google Play and take a run through the winter town with Bubu and Dudu.",
+        "video": "https://youtube.com/shorts/TrBvNkZpg38",
+        "store": true
+      }
+    ]
   },
   {
     "slug": "machinedost",
