@@ -141,5 +141,9 @@
       "desc": "A small CSS library that makes animated alphabets.",
       "url": "https://github.com/MAsif786/alpha.css"
     }
-  ]
+  ],
+  "community": {
+    "label": "Discord",
+    "url": "https://discord.gg/kRuHpdtFkh"
+  }
 }
