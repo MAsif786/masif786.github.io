@@ -150,10 +150,10 @@
     "tagline": "An old phone that watches your shop or home at night.",
     "description": "Turns an old phone into a night guard that listens for break-ins, then calls and texts the people you trust.",
     "platform": "Android",
-    "status": "soon",
-    "kind": "",
-    "icon": "",
-    "hero": "",
+    "status": "beta",
+    "kind": "app",
+    "icon": "media/icon.png",
+    "hero": "media/hero.png",
     "storeUrl": "",
     "theme": {
       "bg": "#0b0f1a",
@@ -162,6 +162,16 @@
       "acc": "#5fd8ff",
       "card": "#131a2b",
       "font": "system"
+    },
+    "beta": {
+      "package": "com.pehra.app",
+      "groups": [
+        {
+          "name": "ace-apps",
+          "url": "https://groups.google.com/g/ace-apps"
+        }
+      ],
+      "minAndroid": "9.0"
     }
   }
 ]
